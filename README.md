@@ -1,5 +1,7 @@
 # Pearls | ShortageSignal — ChatGPT + Claude plugin (v1.2.3)
 
+[![mcptry](https://mcptry.com/badge/com.glenride/pearls)](https://mcptry.com/servers/com.glenride/pearls)
+
 Source-backed drug shortage intelligence from the weekly Glenride GA-01 snapshot.
 **Tagline:** "Know what is reported. Know where it came from. Know when it was verified."
 
