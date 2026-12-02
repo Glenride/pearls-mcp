@@ -1,0 +1,16 @@
+# Pearls | ShortageSignal — skill → MCP server dependency.
+#
+# The Pearls skill requires the ShortageSignal MCP server. The URL
+# below is the VERIFIED production/submission endpoint
+# (pearls-mcp.glenride.com) — Docker container pearls-mcp-glenride
+# on the iMac, port 8790, Cloudflare Tunnel imac-homelab.
+# /health returns {ok:true,app:"pearls",version:"1.2.3"}; the four
+# tools answer against the GA-01 snapshot (latest dated dir wins).
+# Development uses a local tunnel instead.
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pearls"
+      description: "Source-backed drug-shortage intelligence from the Pearls snapshot"
+      transport: "streamable_http"
+      url: "https://pearls-mcp.glenride.com/mcp"

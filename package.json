@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "description": "Pearls ShortageSignal \u2014 source-backed drug-shortage intelligence plugin for ChatGPT (MCP Apps UI) and Claude (remote MCP connector). One MCP server, one POST /mcp endpoint. Every answer carries its evidence: source, source record, source dates, and the time Pearls verified it. Answers from the live GA-01 weekly snapshot only, at public-summary level. Research context, not clinical guidance.",
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.16.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "pearls-plugin",
+  "private": true,
+  "scripts": {
+    "build": "tsc && npm run build --prefix web",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "test": "tsx tests/test-live.ts && tsx tests/test-comparison.ts && tsx tests/test-data.ts && tsx tests/test-skill.ts && tsx tests/test-ui.ts && tsx tests/test-evidence.ts",
+    "compare": "tsx tests/compare-report.ts",
+    "build:web": "npm run build --prefix web"
+  },
+  "type": "module",
+  "version": "1.2.3"
+}

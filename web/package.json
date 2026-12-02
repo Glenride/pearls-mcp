@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "description": "Pearls ShortageSignal inline card \u2014 MCP Apps UI component. Renders only validated data supplied by the server; no fetching, no credentials, no window.openai.",
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.5.0"
+  },
+  "name": "pearls-widget",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/component.tsx --bundle --format=esm --jsx=automatic --outfile=dist/component.js --minify"
+  },
+  "type": "module",
+  "version": "1.2.2"
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Drug shortage intelligence from FDA + ASHP public data, with attested weekly snapshots.",
+  "name": "com.glenride/pearls",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pearls-mcp.glenride.com/mcp"
+    }
+  ],
+  "title": "Pearls",
+  "version": "1.2.4",
+  "websiteUrl": "https://pearls.glenride.com",
+  "icons": [
+    {
+      "src": "https://pearls.glenride.com/pearls-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://pearls.glenride.com/pearls-logo-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    },
+    {
+      "src": "https://pearls.glenride.com/pearls-logo-256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://pearls.glenride.com/pearls-logo-128.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Glenride/pearls-mcp",
+    "source": "github"
+  }
+}

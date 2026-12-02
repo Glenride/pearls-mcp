@@ -1,0 +1,29 @@
+version: 3
+name: custom
+displayName: Custom MCP Servers
+registry:
+  pearls:
+    description: "Pearls ShortageSignal — source-backed drug-shortage intelligence. One MCP server, one POST /mcp endpoint. Every answer carries its evidence: source, source record, source dates, and the time Pearls verified it. Answers from the live GA-01 weekly snapshot only, at public-summary level. Research context, not clinical guidance."
+    title: Pearls
+    type: remote
+    dateAdded: "2026-11-24T00:00:00Z"
+    ref: ""
+    source: ""
+    remote:
+      transport_type: streamable-http
+      url: https://pearls-mcp.dvaughnhouse.com/mcp
+    tools:
+      - name: search_shortages
+      - name: get_drug_shortage
+      - name: get_shortage_snapshot
+      - name: render_shortage_widget
+    prompts: 0
+    resources: {}
+    metadata:
+      category: health
+      tags:
+        - pearls
+        - drug-shortages
+        - pharma
+        - remote
+      owner: glenride

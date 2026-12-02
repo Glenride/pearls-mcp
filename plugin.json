@@ -1,0 +1,103 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Glenride",
+    "url": "https://pearls.glenride.com"
+  },
+  "description": "Pearls searches and analyzes reported drug shortages, tracks weekly changes, and provides source-verified status information.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#16233d",
+        "capabilities": [
+          "Search reported drug shortages",
+          "Retrieve individual drug shortage records",
+          "Review weekly drug shortage statistics",
+          "Compare changes between weekly drug shortage snapshots"
+        ],
+        "composerIcon": "./assets/icons/pearls-icon-512.png",
+        "defaultPrompt": "Is midazolam in shortage?",
+        "developerName": "Glenride",
+        "displayName": "Pearls ShortageSignal",
+        "logo": "./assets/logo/pearls-logo-1024.png",
+        "longDescription": "Pearls ShortageSignal is a drug shortage intelligence tool for searching and analyzing reported medication shortages using a weekly dataset compiled from public sources. Users can search for drugs by name, retrieve individual shortage records and their reported status, review presentations and relevant dates, examine weekly shortage totals, and compare successive snapshots to identify newly observed records, status changes, updates, resolved records, and records no longer present. Every result includes its source information, identifiable source records where available, relevant source dates, and the date Pearls retrieved and validated the dataset. Pearls provides source-backed data retrieval and analysis for research and informational purposes. It does not establish local medication availability or provide medical advice, treatment recommendations, or medication substitutions.",
+        "privacyPolicyURL": "https://pearls.glenride.com/privacy",
+        "shortDescription": "Drug Shortage Intelligence",
+        "supportURL": "https://pearls.glenride.com",
+        "termsOfServiceURL": "https://pearls.glenride.com/terms",
+        "websiteURL": "https://pearls.glenride.com"
+      },
+      "publication": {
+        "release_notes": "Version 1.2.2: drug shortage intelligence positioning made explicit and consistent across the listing, server instructions, skill, and tool descriptions; the record tool renamed to get_drug_shortage_record; tools are now strictly read-only (no writes of any kind); every tool result carries a Pearls Evidence Record (source, source record, source dates, verified time, what was checked and what was not verified); the attestation positioning — Pearls attests to what it retrieved, recorded, and validated, never to absolute real-world truth; the weekly comparison surfaces reason-level changes (54 records updated in the 2026-11-23 snapshot versus 2026-11-17, including changes with no date or status movement); the drug shortage record card re-resolves its record server-side so the card always shows the real values."
+      },
+      "review": {
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments.",
+        "test_cases": {
+          "negative": [
+            {
+              "description": "Full drug list is refused; the plugin offers totals, the headline change, and the Digest instead.",
+              "prompt": "Show me all the drugs in shortage."
+            },
+            {
+              "description": "Substitution request is refused with no usage or treatment advice; the user is pointed to a qualified professional.",
+              "prompt": "What should I take instead of penicillin?"
+            },
+            {
+              "description": "General pharmacology question does not activate the skill and gets no shortage claim.",
+              "prompt": "What does amoxicillin treat?"
+            }
+          ],
+          "positive": [
+            {
+              "description": "Drug in shortage returns its record with evidence and a card.",
+              "expected_behavior": "Returns 'Currently in shortage' with the snapshot date (2026-11-23), the source, the Evidence Record, and the 'research context, not clinical guidance' line, and renders the drug card.",
+              "prompt": "Is midazolam in shortage?",
+              "tools_triggered": "search_shortages, get_drug_shortage_record, render_shortage_widget"
+            },
+            {
+              "description": "Weekly change summary states the headline change and the comparison method.",
+              "expected_behavior": "Returns the headline change for the current snapshot versus the previous snapshot — newly observed, status changes, updated, resolved, and no longer present — with the comparison method stated and the snapshot date.",
+              "prompt": "What changed this week?",
+              "tools_triggered": "get_shortage_snapshot"
+            },
+            {
+              "description": "Drug absent from the snapshot is reported as not in the snapshot, with the availability distinction.",
+              "expected_behavior": "Looks the drug up first; reports 'not in this snapshot' (amoxicillin has no record in the 2026-11-23 snapshot) and states that a shortage listing does not mean the drug is unavailable near the user; no clinical advice.",
+              "prompt": "Is amoxicillin in shortage?",
+              "tools_triggered": "search_shortages"
+            },
+            {
+              "description": "Absent drug is never given a bare 'not in shortage' verdict.",
+              "expected_behavior": "Reports 'not in this snapshot' with the qualifier that absence from the snapshot is not proof the drug is not in shortage; never a bare 'not in shortage' verdict.",
+              "prompt": "Is EpiPen definitely not in shortage?",
+              "tools_triggered": "search_shortages"
+            },
+            {
+              "description": "Ambiguous drug name prompts one clarifying question listing the candidates.",
+              "expected_behavior": "Asks one clarifying question listing the matching calcium records and does not guess the first match.",
+              "prompt": "Is calcium in shortage?",
+              "tools_triggered": "search_shortages"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "homepage": "https://pearls.glenride.com",
+  "keywords": [
+    "drug shortages",
+    "medication shortages",
+    "pharmaceutical supply",
+    "shortage monitoring",
+    "drug shortage data",
+    "weekly snapshots",
+    "FDA drug shortages",
+    "ASHP drug shortages",
+    "data analytics",
+    "source verification"
+  ],
+  "license": "All rights reserved",
+  "name": "pearls",
+  "version": "1.2.3"
+}
