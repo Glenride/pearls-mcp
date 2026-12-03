@@ -94,7 +94,7 @@ function main() {
   check("B16 sole-source change is yes/no (J)", upd("GA01-drug-j")?.changes.some((c) => c === "sole source stated no → yes") === true, JSON.stringify(upd("GA01-drug-j")?.changes));
   check("B17 status-value changes never claim per-presentation identities", r.limitations.some((l) => l.includes("distinct status values")));
 
-  console.log("\n== §22B comparison tests (live Nov 21 vs Nov 17) ==");
+  console.log("\n== §22B comparison tests (live Nov 30 vs Nov 23) ==");
   const live = compareLatest();
   check("B18 live comparison available", live !== null);
   if (live) {
@@ -103,16 +103,21 @@ function main() {
     check("B21 live: 0 resolved (none disappeared into resolved)", live.counts.resolved === 0);
     check("B22 live: no removed event is classified resolved", live.removed.every((e) => !live.resolved.some((x) => x.event_id === e.event_id)));
     check("B23 live: newly observed are never called 'newly reported'", !live.headline_change.includes("newly reported") && !JSON.stringify(live.newly_observed).includes("newly reported"));
-    check("B24 live: previous date is the dated dir, not prior_snapshot_date", live.previous_date === "2026-11-17");
-    // v1.2: the deepened diff surfaces one record the v1.1 diff missed —
-    // Promethazine Hydrochloride Injection, whose stated shortage reason
-    // changed ("Other" → "Demand increase for the drug") with no
-    // date/count/status change. True updated count is 54, not 53.
-    check("B25 live: 54 updated (v1.2 deepened diff)", live.counts.updated === 54, `got ${live.counts.updated}`);
+    check("B24 live: previous date is the dated dir, not prior_snapshot_date", live.previous_date === "2026-11-23");
+    // v1.2: the deepened diff surfaces records the v1.1 diff missed —
+    // reason-only changes with no date/count/status change. In the
+    // Nov 30 vs Nov 23 pair all 14 updates are reason changes;
+    // Promethazine's stated reason moved "Demand increase for the
+    // drug" → "Other" (it moved the other way in the Nov 21 pair).
+    check("B25 live: 14 updated (v1.2 deepened diff)", live.counts.updated === 14, `got ${live.counts.updated}`);
     const prom = live.updated.find((u) => u.event_id === "GA01-promethazine-hydrochloride-injection");
-    check("B26 live: Promethazine updated by reason change alone", prom?.changes.some((c) => c === 'shortage reason "Other" → "Demand increase for the drug"') === true, JSON.stringify(prom?.changes));
-    const hydro = live.updated.find((u) => u.generic_name === "Hydroxocobalamin Injection");
-    check("B27 live: Hydroxocobalamin gains a status value", hydro?.changes.some((c) => c === "presentation status added: to_be_discontinued") === true, JSON.stringify(hydro?.changes));
+    check("B26 live: Promethazine updated by reason change alone", prom?.changes.some((c) => c === 'shortage reason "Demand increase for the drug" → "Other"') === true, JSON.stringify(prom?.changes));
+    // No record in this pair has a presentation-status change (B12/B13
+    // cover that mechanism synthetically); spot-check the opposite
+    // reason direction instead — Carboplatin moved "Other" →
+    // "Demand increase for the drug".
+    const carbo = live.updated.find((u) => u.generic_name === "Carboplatin Injection");
+    check("B27 live: Carboplatin updated by reason change (opposite direction)", carbo?.changes.some((c) => c === 'shortage reason "Other" → "Demand increase for the drug"') === true, JSON.stringify(carbo?.changes));
   }
   summary("§22B comparison tests");
 }

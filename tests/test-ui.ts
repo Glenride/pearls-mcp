@@ -48,7 +48,7 @@ async function main() {
     const pen = await callTool(client, "get_drug_shortage_record", { generic_name: "Penicillin G Benzathine Injection" });
 
     const drugHtml = plain(renderToString(React.createElement(DrugView, { payload: drug.structured })));
-    check("F8 drug card renders name + status + dates", drugHtml.includes("Midazolam Hydrochloride Injection") && drugHtml.includes("Currently in shortage") && drugHtml.includes("2026-11-21"));
+    check("F8 drug card renders name + status + dates", drugHtml.includes("Midazolam Hydrochloride Injection") && drugHtml.includes("Currently in shortage") && drugHtml.includes("2026-11-30"));
     check("F9 drug card carries the disclaimer", drugHtml.includes("Research context, not clinical guidance"));
 
     const missingHtml = plain(renderToString(React.createElement(DrugView, { payload: missing.structured })));
@@ -58,13 +58,13 @@ async function main() {
     check("F11 ambiguous card lists candidates and asks", ambigHtml.includes("Which record did you mean?") && ambigHtml.includes("Calcium Chloride"));
 
     const snapHtml = plain(renderToString(React.createElement(SnapshotView, { payload: snap.structured })));
-    check("F12 snapshot card renders totals + change", snapHtml.includes("225 events") && snapHtml.includes("Currently in shortage") && snapHtml.includes("3 newly observed") && snapHtml.includes("no longer present"));
+    check("F12 snapshot card renders totals + change", snapHtml.includes("224 events") && snapHtml.includes("Currently in shortage") && snapHtml.includes("3 newly observed") && snapHtml.includes("no longer present"));
 
     const changesPayload = { ...(snap.structured as Record<string, unknown>) };
     const changesHtml = plain(renderToString(React.createElement(ChangesView, { payload: changesPayload })));
-    check("F13 changes card renders counts + 'no longer present'", changesHtml.includes("no longer present in the current dataset") && changesHtml.includes("What changed since 2026-11-17"));
-    // v1.2 — the updated list renders: updated count + a sample updated record with its change strings
-    check("F20 changes card renders the updated list (names + change notes)", changesHtml.includes("54 updated") && changesHtml.includes("Promethazine Hydrochloride Injection") && changesHtml.includes("shortage reason") && changesHtml.includes("Hydroxocobalamin Injection") && changesHtml.includes("presentation status added: to_be_discontinued"));
+    check("F13 changes card renders counts + 'no longer present'", changesHtml.includes("no longer present in the current dataset") && changesHtml.includes("What changed since 2026-11-23"));
+    // v1.2 — the updated list renders: updated count + sample updated records with their change strings
+    check("F20 changes card renders the updated list (names + change notes)", changesHtml.includes("14 updated") && changesHtml.includes("Promethazine Hydrochloride Injection") && changesHtml.includes("shortage reason") && changesHtml.includes("Carboplatin Injection"));
 
     // v1.2.1 — the card renders the server-resolved record (regression:
     // the live card showed "not listed" rows for a record whose

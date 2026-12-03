@@ -42,8 +42,8 @@ async function main() {
     const tools = await client.listTools();
     const names = tools.tools.map((t) => t.name).sort();
     check(
-      "E4 exactly 4 tools advertised",
-      names.join(",") === "get_drug_shortage_record,get_shortage_snapshot,render_shortage_widget,search_shortages",
+      "E4 exactly 6 tools advertised (4 original + 2 Pearls Evolution)",
+      names.join(",") === "assess_product_exposure,generate_exposure_report,get_drug_shortage_record,get_shortage_snapshot,render_shortage_widget,search_shortages",
       names.join(",")
     );
     const search = tools.tools.find((t) => t.name === "search_shortages")!;
@@ -78,7 +78,7 @@ async function main() {
     // 1. Valid drug search
     const s1 = await callTool(client, "search_shortages", { query: "midazolam" });
     check("A1 valid search finds midazolam", s1.structured.found === true && (s1.structured.total_matching as number) >= 1);
-    check("A1b answer carries snapshot date + sources + disclaimer", s1.structured.snapshot_date === "2026-11-21" && Array.isArray(s1.structured.sources) && (s1.structured.sources as unknown[]).length >= 1 && typeof s1.structured.disclaimer === "string" && (s1.structured.disclaimer as string).includes("not clinical guidance"));
+    check("A1b answer carries snapshot date + sources + disclaimer", s1.structured.snapshot_date === "2026-11-30" && Array.isArray(s1.structured.sources) && (s1.structured.sources as unknown[]).length >= 1 && typeof s1.structured.disclaimer === "string" && (s1.structured.disclaimer as string).includes("not clinical guidance"));
     check("A1c answer is answer-first (no 'Heard:' repeat)", !s1.text.startsWith("Heard:"));
 
     // 2. Exact drug search
@@ -120,8 +120,8 @@ async function main() {
 
     // 10. Snapshot overview
     const s10 = await callTool(client, "get_shortage_snapshot", {});
-    check("A10 snapshot totals: 225 events, 69/150/6 by status", (s10.structured.totals as { event_count?: number })?.event_count === 225, JSON.stringify(s10.structured.totals));
-    check("A10b snapshot carries comparison vs 2026-11-17", (s10.structured.change as { previous_date?: string })?.previous_date === "2026-11-17");
+    check("A10 snapshot totals: 224 events, 69/149/6 by status", (s10.structured.totals as { event_count?: number })?.event_count === 224, JSON.stringify(s10.structured.totals));
+    check("A10b snapshot carries comparison vs 2026-11-23", (s10.structured.change as { previous_date?: string })?.previous_date === "2026-11-23");
     check("A10c headline change is the real diff", typeof s10.structured.headline_change === "string" && (s10.structured.headline_change as string).includes("3 newly observed") && (s10.structured.headline_change as string).includes("4 no longer present"), String(s10.structured.headline_change));
 
     // 11. Render tool without data → error, not a lookup
@@ -160,13 +160,13 @@ async function main() {
     // R4/R5: snapshot + changes recompute with no data at all
     const r4 = await callTool(client, "render_shortage_widget", { kind: "snapshot" });
     check(
-      "R4 render snapshot with no data recomputes totals (225 events)",
-      r4.isError !== true && ((r4.structured.data as { totals?: { event_count?: number } })?.totals?.event_count ?? 0) === 225
+      "R4 render snapshot with no data recomputes totals (224 events)",
+      r4.isError !== true && ((r4.structured.data as { totals?: { event_count?: number } })?.totals?.event_count ?? 0) === 224
     );
     const r5 = await callTool(client, "render_shortage_widget", { kind: "changes" });
     check(
-      "R5 render changes with no data recomputes the diff (54 updated)",
-      r5.isError !== true && (((r5.structured.data as { change?: { counts?: { updated?: number } } })?.change?.counts?.updated) ?? 0) === 54
+      "R5 render changes with no data recomputes the diff (14 updated)",
+      r5.isError !== true && (((r5.structured.data as { change?: { counts?: { updated?: number } } })?.change?.counts?.updated) ?? 0) === 14
     );
 
     // 13. Resource read returns the widget bundle
@@ -183,7 +183,7 @@ async function main() {
     check("A15 missing required argument rejected", s15.isError === true && s15.text.includes("Invalid input"));
 
     // --- §22G: Claude headless validation (same client, no UI) ---
-    check("G1 headless client lists all tools without UI", tools.tools.length === 4);
+    check("G1 headless client lists all tools without UI", tools.tools.length === 6);
     check("G2 headless drug lookup works", s2.structured.found === true);
     check("G3 headless snapshot works", s10.structured.success === true);
     check("G4 headless error handling (no match) is a clean answer, not a crash", s9.structured.found === false);
