@@ -1,0 +1,5006 @@
+[
+  {
+    "event_id": "GA01-rivaroxaban-for-suspension",
+    "generic_name": "Rivaroxaban For Suspension",
+    "rxcui": "1114198",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-18",
+    "last_update_date": "2026-09-18",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-arsenic-trioxide-injection",
+    "generic_name": "Arsenic Trioxide Injection",
+    "rxcui": "829926",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-02-24",
+    "last_update_date": "2026-09-21",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-leflunomide-tablet",
+    "generic_name": "Leflunomide Tablet",
+    "rxcui": "205284",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Rheumatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 5,
+    "first_posted_date": "2026-06-08",
+    "last_update_date": "2026-06-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-emtricitabine-capsule",
+    "generic_name": "Emtricitabine Capsule",
+    "rxcui": "403875",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-06-17",
+    "last_update_date": "2026-06-17",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-cefazolin-in-dextrose-injection",
+    "generic_name": "Cefazolin in Dextrose Injection",
+    "rxcui": "1665050",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-10-30",
+    "last_update_date": "2026-10-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ropivacaine-hydrochloride-injection",
+    "generic_name": "Ropivacaine Hydrochloride Injection",
+    "rxcui": "905189",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 49,
+    "first_posted_date": "2018-03-23",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-peritoneal-dialysis-solution",
+    "generic_name": "Peritoneal Dialysis Solution",
+    "rxcui": null,
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Renal"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2026-03-10",
+    "last_update_date": "2026-03-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lisdexamfetamine-dimesylate-tablet-chewable",
+    "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+    "rxcui": "854830",
+    "dosage_form": "Tablet, Chewable",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 18,
+    "first_posted_date": "2023-07-14",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-gadobutrol-injection",
+    "generic_name": "Gadobutrol Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Medical Imaging"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-06-30",
+    "last_update_date": "2026-06-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dextrose-monohydrate-5-injection",
+    "generic_name": "Dextrose Monohydrate 5% Injection",
+    "rxcui": "1795477",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Other",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 36,
+    "first_posted_date": "2022-02-14",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-bupivacaine-hydrochloride-epinephrine-bitartrate-injection",
+    "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+    "rxcui": "1672917",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Anesthesia"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 26,
+    "first_posted_date": "2018-02-20",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-rocuronium-bromide-injection",
+    "generic_name": "Rocuronium Bromide Injection",
+    "rxcui": "1234995",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 26,
+    "first_posted_date": "2023-02-15",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Delay in shipping of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-plerixafor-injection",
+    "generic_name": "Plerixafor Injection",
+    "rxcui": "828700",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-03-13",
+    "last_update_date": "2026-03-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lopinavir-and-ritonavir-tablet",
+    "generic_name": "Lopinavir and Ritonavir Tablet",
+    "rxcui": "311369",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-07-24",
+    "last_update_date": "2026-07-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-amphetamine-aspartate-monohydrate-amphetamine-sulfate-dextroamphetamine-sacchara",
+    "generic_name": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+    "rxcui": "541363",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 73,
+    "first_posted_date": "2022-10-12",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dobutamine-hydrochloride-injection",
+    "generic_name": "Dobutamine Hydrochloride Injection",
+    "rxcui": "1812168",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular",
+      "Pediatric",
+      "Renal"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 10,
+    "first_posted_date": "2017-11-06",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-carboplatin-injection",
+    "generic_name": "Carboplatin Injection",
+    "rxcui": "597195",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 35,
+    "first_posted_date": "2023-04-28",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-remifentanil-hydrochloride-injection",
+    "generic_name": "Remifentanil Hydrochloride Injection",
+    "rxcui": "1729578",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 9,
+    "first_posted_date": "2022-06-28",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-maraviroc-solution",
+    "generic_name": "Maraviroc Solution",
+    "rxcui": "728223",
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-20",
+    "last_update_date": "2026-01-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-insulin-glargine-aglr-injection",
+    "generic_name": "Insulin Glargine-aglr Injection",
+    "rxcui": "2589008",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-01",
+    "last_update_date": "2026-09-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dopamine-hydrochloride-injection",
+    "generic_name": "Dopamine Hydrochloride Injection",
+    "rxcui": "1743938",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 11,
+    "first_posted_date": "2017-11-06",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-amino-acid-injection",
+    "generic_name": "Amino Acid Injection",
+    "rxcui": "800584",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Gastroenterology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 16,
+    "first_posted_date": "2020-12-08",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Shortage of an active ingredient",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sodium-chloride-0-9-injection",
+    "generic_name": "Sodium Chloride 0.9% Injection",
+    "rxcui": "1807547",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Gastroenterology",
+      "Other",
+      "Renal"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2025-12-03",
+    "last_update_date": "2025-12-03",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-nitrofurantoin-oral-suspension",
+    "generic_name": "Nitrofurantoin Oral Suspension",
+    "rxcui": "311989",
+    "dosage_form": "Oral Suspension",
+    "therapeutic_category": [
+      "Anti-Infective",
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-10",
+    "last_update_date": "2026-04-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lidocaine-hydrochloride-injection",
+    "generic_name": "Lidocaine Hydrochloride Injection",
+    "rxcui": "1737761",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia",
+      "Cardiovascular",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 65,
+    "first_posted_date": "2012-02-22",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-furosemide-injection",
+    "generic_name": "Furosemide Injection",
+    "rxcui": "1719286",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 30,
+    "first_posted_date": "2020-04-07",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-calcium-chloride-dextrose-magnesium-chloride-sodium-chloride-sodium-lactate-intr",
+    "generic_name": "Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",
+    "rxcui": "799999",
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Renal"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 18,
+    "first_posted_date": "2026-08-03",
+    "last_update_date": "2026-08-03",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-metoprolol-succinate-tablet-extended-release",
+    "generic_name": "Metoprolol Succinate Tablet, Extended Release",
+    "rxcui": "866412",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 7,
+    "first_posted_date": "2026-08-31",
+    "last_update_date": "2026-08-31",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ketorolac-tromethamine-injection",
+    "generic_name": "Ketorolac Tromethamine Injection",
+    "rxcui": "860092",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 25,
+    "first_posted_date": "2018-03-23",
+    "last_update_date": "2026-11-20",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-doxycycline-hyclate-tablet-delayed-release",
+    "generic_name": "Doxycycline Hyclate Tablet, Delayed Release",
+    "rxcui": "1423080",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-07-30",
+    "last_update_date": "2026-07-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-cisatracurium-besylate-injection",
+    "generic_name": "Cisatracurium Besylate Injection",
+    "rxcui": "199211",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-05-06",
+    "last_update_date": "2026-09-11",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-bupivacaine-hydrochloride-injection",
+    "generic_name": "Bupivacaine Hydrochloride Injection",
+    "rxcui": "1012396",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Anesthesia"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 62,
+    "first_posted_date": "2018-02-20",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-midazolam-hydrochloride-injection",
+    "generic_name": "Midazolam Hydrochloride Injection",
+    "rxcui": "311700",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia",
+      "Neurology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 30,
+    "first_posted_date": "2020-04-02",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-etomidate-injection",
+    "generic_name": "Etomidate Injection",
+    "rxcui": "1654006",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 18,
+    "first_posted_date": "2022-10-05",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-clonazepam-tablet",
+    "generic_name": "Clonazepam Tablet",
+    "rxcui": "197527",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Neurology",
+      "Pediatric",
+      "Psychiatry"
+    ],
+    "status": "resolved",
+    "presentation_statuses": [
+      "resolved"
+    ],
+    "presentation_count": 40,
+    "first_posted_date": "2023-03-10",
+    "last_update_date": "2026-11-04",
+    "resolved_date": "2026-11-04",
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-bendamustine-hydrochloride-injection",
+    "generic_name": "Bendamustine Hydrochloride Injection",
+    "rxcui": "1726097",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Medical Imaging"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-13",
+    "last_update_date": "2026-11-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-molnupiravir-capsule",
+    "generic_name": "Molnupiravir Capsule",
+    "rxcui": null,
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Anti-Infective",
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-10-20",
+    "last_update_date": "2026-10-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-daptomycin-injection",
+    "generic_name": "Daptomycin Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-06-30",
+    "last_update_date": "2026-06-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-rifampin-injection",
+    "generic_name": "Rifampin Injection",
+    "rxcui": "312821",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 5,
+    "first_posted_date": "2021-02-17",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-metformin-hydrochloride-tablet-extended-release",
+    "generic_name": "Metformin Hydrochloride Tablet, Extended Release",
+    "rxcui": "1807894",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-10-22",
+    "last_update_date": "2026-10-22",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-clindamycin-phosphate-injection",
+    "generic_name": "Clindamycin Phosphate Injection",
+    "rxcui": "309335",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 23,
+    "first_posted_date": "2023-03-21",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sterile-water-injection",
+    "generic_name": "Sterile Water Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Other"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 13,
+    "first_posted_date": "2021-11-23",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-penicillin-g-benzathine-injection",
+    "generic_name": "Penicillin G Benzathine Injection",
+    "rxcui": "2671687",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2023-04-26",
+    "last_update_date": "2026-11-06",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lisdexamfetamine-dimesylate-capsule",
+    "generic_name": "Lisdexamfetamine Dimesylate Capsule",
+    "rxcui": "854830",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 90,
+    "first_posted_date": "2023-07-14",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Shortage of an active ingredient",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-heparin-sodium-injection",
+    "generic_name": "Heparin Sodium Injection",
+    "rxcui": "1658690",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 8,
+    "first_posted_date": "2017-11-14",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dexmedetomidine-hydrochloride-injection",
+    "generic_name": "Dexmedetomidine Hydrochloride Injection",
+    "rxcui": "309710",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 60,
+    "first_posted_date": "2020-04-10",
+    "last_update_date": "2026-11-20",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-phenoxybenzamine-hydrochloride-capsule",
+    "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
+    "rxcui": null,
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2025-12-01",
+    "last_update_date": "2025-12-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-hydromorphone-hydrochloride-injection",
+    "generic_name": "Hydromorphone Hydrochloride Injection",
+    "rxcui": "897745",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 26,
+    "first_posted_date": "2017-10-31",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-quinapril-hydrochlorothiazide-tablet",
+    "generic_name": "Quinapril/Hydrochlorothiazide Tablet",
+    "rxcui": "310796",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2023-01-19",
+    "last_update_date": "2026-11-16",
+    "resolved_date": null,
+    "shortage_reason": "Discontinuation of the manufacture of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-icosapent-ethyl-capsule",
+    "generic_name": "Icosapent Ethyl Capsule",
+    "rxcui": null,
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-04-01",
+    "last_update_date": "2026-04-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dextrose-monohydrate-10-injection",
+    "generic_name": "Dextrose Monohydrate 10% Injection",
+    "rxcui": "1795477",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Other",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 13,
+    "first_posted_date": "2022-03-01",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-clindamycin-palmitate-hydrochloride-injection",
+    "generic_name": "Clindamycin Palmitate Hydrochloride Injection",
+    "rxcui": "562266",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-02-27",
+    "last_update_date": "2026-03-26",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sufentanil-citrate-injection",
+    "generic_name": "Sufentanil Citrate Injection",
+    "rxcui": "1809097",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2022-05-03",
+    "last_update_date": "2026-11-09",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-morphine-sulfate-injection",
+    "generic_name": "Morphine Sulfate Injection",
+    "rxcui": "894912",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 24,
+    "first_posted_date": "2017-10-31",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-fentanyl-citrate-injection",
+    "generic_name": "Fentanyl Citrate Injection",
+    "rxcui": "1735003",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 20,
+    "first_posted_date": "2012-01-01",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-diltiazem-hydrochloride-injection",
+    "generic_name": "Diltiazem Hydrochloride Injection",
+    "rxcui": "1791230",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-05",
+    "last_update_date": "2026-01-05",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-methotrexate-sodium-injection",
+    "generic_name": "Methotrexate Sodium Injection",
+    "rxcui": "1655956",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology",
+      "Rheumatology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 15,
+    "first_posted_date": "2023-03-13",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ketorolac-tromethamine-tablet",
+    "generic_name": "Ketorolac Tromethamine Tablet",
+    "rxcui": "834022",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-20",
+    "last_update_date": "2026-04-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-diclofenac-sodium-tablet-delayed-release",
+    "generic_name": "Diclofenac Sodium Tablet, Delayed Release",
+    "rxcui": "855906",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Musculoskeletal",
+      "Rheumatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2026-08-13",
+    "last_update_date": "2026-08-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dexamethasone-sodium-phosphate-injection",
+    "generic_name": "Dexamethasone Sodium Phosphate Injection",
+    "rxcui": "1116927",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Dermatology",
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Hematology",
+      "Neurology",
+      "Oncology",
+      "Ophthalmology",
+      "Other",
+      "Pulmonary/Allergy",
+      "Rheumatology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 19,
+    "first_posted_date": "2019-02-08",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-caspofungin-acetate-injection",
+    "generic_name": "Caspofungin Acetate Injection",
+    "rxcui": "828539",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-01-12",
+    "last_update_date": "2026-06-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-methylprednisolone-acetate-injection",
+    "generic_name": "Methylprednisolone Acetate Injection",
+    "rxcui": "1358510",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Rheumatology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 23,
+    "first_posted_date": "2021-12-15",
+    "last_update_date": "2026-11-20",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lincomycin-hydrochloride-injection",
+    "generic_name": "Lincomycin Hydrochloride Injection",
+    "rxcui": "239212",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-02-25",
+    "last_update_date": "2026-11-06",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-epinephrine-bitartrate-lidocaine-hydrochloride-injection",
+    "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+    "rxcui": "1010688",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 22,
+    "first_posted_date": "2012-02-22",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-quinapril-hydrochloride-tablet",
+    "generic_name": "Quinapril Hydrochloride Tablet",
+    "rxcui": "312748",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 16,
+    "first_posted_date": "2023-01-19",
+    "last_update_date": "2026-11-16",
+    "resolved_date": null,
+    "shortage_reason": "Shortage of an active ingredient",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-bumetanide-injection",
+    "generic_name": "Bumetanide Injection",
+    "rxcui": "282486",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "resolved",
+    "presentation_statuses": [
+      "resolved"
+    ],
+    "presentation_count": 12,
+    "first_posted_date": "2017-12-13",
+    "last_update_date": "2026-09-30",
+    "resolved_date": "2026-09-30",
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-nebivolol-hydrochloride-tablet",
+    "generic_name": "Nebivolol Hydrochloride Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 16,
+    "first_posted_date": "2026-03-25",
+    "last_update_date": "2026-03-25",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-fluvastatin-sodium-tablet-extended-release",
+    "generic_name": "Fluvastatin Sodium Tablet, Extended Release",
+    "rxcui": "360507",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-01-27",
+    "last_update_date": "2026-01-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-docetaxel-injection",
+    "generic_name": "Docetaxel Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-02-20",
+    "last_update_date": "2026-02-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-atropine-sulfate-injection",
+    "generic_name": "Atropine Sulfate Injection",
+    "rxcui": "1190776",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia",
+      "Neurology",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 17,
+    "first_posted_date": "2012-01-01",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Requirements related to complying with good manufacturing practices",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lorazepam-injection",
+    "generic_name": "Lorazepam Injection",
+    "rxcui": "206819",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 11,
+    "first_posted_date": "2018-05-03",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-glyburide-tablet",
+    "generic_name": "Glyburide Tablet",
+    "rxcui": "197737",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-08-10",
+    "last_update_date": "2026-08-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-enoxaparin-sodium-injection",
+    "generic_name": "Enoxaparin Sodium Injection",
+    "rxcui": "854228",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 24,
+    "first_posted_date": "2026-10-20",
+    "last_update_date": "2026-10-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-promethazine-hydrochloride-injection",
+    "generic_name": "Promethazine Hydrochloride Injection",
+    "rxcui": "992460",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Gastroenterology",
+      "Other",
+      "Pediatric",
+      "Pulmonary/Allergy"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 10,
+    "first_posted_date": "2023-11-21",
+    "last_update_date": "2026-10-14",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-meperidine-hydrochloride-injection",
+    "generic_name": "Meperidine Hydrochloride Injection",
+    "rxcui": "861476",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2025-05-30",
+    "last_update_date": "2026-11-09",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-everolimus-tablet",
+    "generic_name": "Everolimus Tablet",
+    "rxcui": "977427",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Transplant"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 12,
+    "first_posted_date": "2026-01-06",
+    "last_update_date": "2026-10-14",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dacomitinib-tablet",
+    "generic_name": "Dacomitinib Tablet",
+    "rxcui": "2058915",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-06-08",
+    "last_update_date": "2026-06-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sodium-acetate-injection",
+    "generic_name": "Sodium Acetate Injection",
+    "rxcui": "237371",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Pediatric",
+      "Total Parenteral Nutrition"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 15,
+    "first_posted_date": "2016-02-03",
+    "last_update_date": "2026-11-15",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-metronidazole-injection",
+    "generic_name": "Metronidazole Injection",
+    "rxcui": "311683",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2022-01-13",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Discontinuation of the manufacture of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-cefepime-hydrochloride-injection",
+    "generic_name": "Cefepime Hydrochloride Injection",
+    "rxcui": "1665088",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-02-10",
+    "last_update_date": "2026-10-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-azithromycin-injection",
+    "generic_name": "Azithromycin Injection",
+    "rxcui": "1668238",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-20",
+    "last_update_date": "2026-01-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-adalimumab-adaz-injection",
+    "generic_name": "Adalimumab-adaz Injection",
+    "rxcui": "2641644",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Rheumatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 5,
+    "first_posted_date": "2026-01-13",
+    "last_update_date": "2026-01-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-gadoterate-meglumine-injection",
+    "generic_name": "Gadoterate Meglumine Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Medical Imaging"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 8,
+    "first_posted_date": "2026-05-21",
+    "last_update_date": "2026-06-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-prazosin-hydrochloride-capsule",
+    "generic_name": "Prazosin Hydrochloride Capsule",
+    "rxcui": null,
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2023-04-28",
+    "last_update_date": "2023-04-28",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-felodipine-tablet-film-coated-extended-release",
+    "generic_name": "Felodipine Tablet, Film Coated, Extended Release",
+    "rxcui": "402695",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-10-07",
+    "last_update_date": "2026-10-07",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-spironolactone-tablet",
+    "generic_name": "Spironolactone Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2025-12-10",
+    "last_update_date": "2026-11-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-hydroxocobalamin-injection",
+    "generic_name": "Hydroxocobalamin Injection",
+    "rxcui": "700496",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Other"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2024-11-04",
+    "last_update_date": "2026-11-20",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-allopurinol-tablet",
+    "generic_name": "Allopurinol Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Oncology",
+      "Renal",
+      "Rheumatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-02-19",
+    "last_update_date": "2026-02-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-morphine-sulfate-suppository",
+    "generic_name": "Morphine Sulfate Suppository",
+    "rxcui": "892516",
+    "dosage_form": "Suppository",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lamotrigine-tablet-extended-release",
+    "generic_name": "Lamotrigine Tablet, Extended Release",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2026-04-29",
+    "last_update_date": "2026-04-29",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dextrose-monohydrate-sodium-chloride-sodium-lactate-calcium-chloride-magnesium-c",
+    "generic_name": "Dextrose Monohydrate, Sodium Chloride, Sodium Lactate, Calcium Chloride, Magnesium Chloride Solution",
+    "rxcui": null,
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Renal"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-10",
+    "last_update_date": "2026-09-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-propranolol-hydrochloride-capsule-extended-release",
+    "generic_name": "Propranolol Hydrochloride Capsule, Extended Release",
+    "rxcui": "856460",
+    "dosage_form": "Capsule, Extended Release",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-11-13",
+    "last_update_date": "2026-11-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ifosfamide-injection",
+    "generic_name": "Ifosfamide Injection",
+    "rxcui": "1791597",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 8,
+    "first_posted_date": "2026-06-12",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-methylphenidate-hydrochloride-tablet-extended-release",
+    "generic_name": "Methylphenidate Hydrochloride Tablet, Extended Release",
+    "rxcui": "1091155",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 34,
+    "first_posted_date": "2023-07-26",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-itraconazole-capsule",
+    "generic_name": "Itraconazole Capsule",
+    "rxcui": "311204",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Anti-Infective",
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-02-27",
+    "last_update_date": "2026-02-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-liraglutide-injection",
+    "generic_name": "Liraglutide Injection",
+    "rxcui": "897122",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage",
+      "to_be_discontinued"
+    ],
+    "presentation_count": 11,
+    "first_posted_date": "2023-07-18",
+    "last_update_date": "2026-10-14",
+    "resolved_date": null,
+    "shortage_reason": "Delay in shipping of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-peginterferon-alfa-2a-injection",
+    "generic_name": "Peginterferon alfa-2a Injection",
+    "rxcui": "351270",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "resolved",
+    "presentation_statuses": [
+      "resolved"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2025-01-24",
+    "last_update_date": "2026-08-27",
+    "resolved_date": "2026-08-27",
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sodium-bicarbonate-injection",
+    "generic_name": "Sodium Bicarbonate Injection",
+    "rxcui": "792582",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 11,
+    "first_posted_date": "2017-03-01",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-mirikizumab-mrkz-injection",
+    "generic_name": "Mirikizumab-mrkz Injection",
+    "rxcui": "2668391",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Gastroenterology",
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2025-12-22",
+    "last_update_date": "2025-12-22",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-tobramycin-sulfate-injection",
+    "generic_name": "Tobramycin Sulfate Injection",
+    "rxcui": "597823",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-17",
+    "last_update_date": "2026-07-17",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-nilutamide-tablet",
+    "generic_name": "Nilutamide Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2025-12-01",
+    "last_update_date": "2025-12-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-medroxyprogesterone-acetate-tablet",
+    "generic_name": "Medroxyprogesterone Acetate Tablet",
+    "rxcui": "1000114",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Urology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-08-31",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ampicillin-sodium-injection",
+    "generic_name": "Ampicillin Sodium Injection",
+    "rxcui": "1721475",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 5,
+    "first_posted_date": "2025-12-08",
+    "last_update_date": "2025-12-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ivermectin-tablet",
+    "generic_name": "Ivermectin Tablet",
+    "rxcui": "261314",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-29",
+    "last_update_date": "2026-09-29",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-aspirin-suppository",
+    "generic_name": "Aspirin Suppository",
+    "rxcui": "198464",
+    "dosage_form": "Suppository",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-succinylcholine-chloride-injection",
+    "generic_name": "Succinylcholine Chloride Injection",
+    "rxcui": "1594589",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-posaconazole-injection",
+    "generic_name": "Posaconazole Injection",
+    "rxcui": "665019",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2025-12-02",
+    "last_update_date": "2025-12-02",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-cefotaxime-sodium-powder-for-solution",
+    "generic_name": "Cefotaxime Sodium Powder, for Solution",
+    "rxcui": "1656313",
+    "dosage_form": "Powder, For Solution",
+    "therapeutic_category": [
+      "Anti-Infective",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2015-02-17",
+    "last_update_date": "2026-10-14",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-doxycycline-hyclate-tablet",
+    "generic_name": "Doxycycline Hyclate Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-01-12",
+    "last_update_date": "2026-01-12",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-podophyllum-resin-topical-tincture",
+    "generic_name": "Podophyllum Resin Topical Tincture",
+    "rxcui": null,
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Dermatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dextrose-monohydrate-70-injection",
+    "generic_name": "Dextrose Monohydrate 70% Injection",
+    "rxcui": "237656",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Other",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2024-10-11",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-cromolyn-sodium-concentrate",
+    "generic_name": "Cromolyn Sodium Concentrate",
+    "rxcui": "831261",
+    "dosage_form": "Concentrate",
+    "therapeutic_category": [
+      "Pulmonary/Allergy"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2023-11-03",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-technetium-tc-99m-pyrophosphate-kit-injection",
+    "generic_name": "Technetium TC-99M Pyrophosphate Kit Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Medical Imaging"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2023-12-27",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-morphine-sulfate-tablet",
+    "generic_name": "Morphine Sulfate Tablet",
+    "rxcui": "892582",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2025-12-22",
+    "last_update_date": "2025-12-22",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-activated-charcoal-oral-suspension",
+    "generic_name": "Activated Charcoal Oral Suspension",
+    "rxcui": "309150",
+    "dosage_form": "Oral Suspension",
+    "therapeutic_category": [
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 5,
+    "first_posted_date": "2026-05-15",
+    "last_update_date": "2026-05-15",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-streptozocin-powder-for-solution",
+    "generic_name": "Streptozocin Powder, For Solution",
+    "rxcui": null,
+    "dosage_form": "Powder, For Solution",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2022-07-12",
+    "last_update_date": "2026-11-16",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ivabradine-solution",
+    "generic_name": "Ivabradine Solution",
+    "rxcui": "1649485",
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-03-24",
+    "last_update_date": "2026-03-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-desmopressin-acetate-spray",
+    "generic_name": "Desmopressin Acetate Spray",
+    "rxcui": "849506",
+    "dosage_form": "Spray",
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2021-03-12",
+    "last_update_date": "2026-11-17",
+    "resolved_date": null,
+    "shortage_reason": "Requirements related to complying with good manufacturing practices",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-oxaliplatin-injection",
+    "generic_name": "Oxaliplatin Injection",
+    "rxcui": "1736776",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-02-25",
+    "last_update_date": "2026-06-29",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-fluticasone-propionate-and-salmeterol-xinafoate-aerosol-metered",
+    "generic_name": "Fluticasone Propionate and Salmeterol Xinafoate Aerosol, Metered",
+    "rxcui": "896231",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Pulmonary/Allergy"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-07-27",
+    "last_update_date": "2026-07-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-azacitidine-injection",
+    "generic_name": "Azacitidine Injection",
+    "rxcui": "485246",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 9,
+    "first_posted_date": "2020-12-18",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-travoprost-ophthalmic-solution",
+    "generic_name": "Travoprost Ophthalmic Solution",
+    "rxcui": "284008",
+    "dosage_form": "Ophthalmic Solution",
+    "therapeutic_category": [
+      "Ophthalmology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-07-07",
+    "last_update_date": "2026-07-07",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dextrose-monohydrate-50-injection",
+    "generic_name": "Dextrose Monohydrate 50% Injection",
+    "rxcui": "727517",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism",
+      "Gastroenterology",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2022-01-13",
+    "last_update_date": "2026-11-09",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ceftriaxone-sodium-injection",
+    "generic_name": "Ceftriaxone Sodium Injection",
+    "rxcui": "1665021",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-10-30",
+    "last_update_date": "2026-10-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-disopyramide-phosphate-capsule-extended-release",
+    "generic_name": "Disopyramide Phosphate Capsule, Extended Release",
+    "rxcui": null,
+    "dosage_form": "Capsule, Extended Release",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-08-24",
+    "last_update_date": "2026-08-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-flurazepam-hydrochloride-capsule",
+    "generic_name": "Flurazepam Hydrochloride Capsule",
+    "rxcui": "1298088",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Neurology",
+      "Oncology",
+      "Other"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 6,
+    "first_posted_date": "2022-08-03",
+    "last_update_date": "2026-09-15",
+    "resolved_date": null,
+    "shortage_reason": "Regulatory delay",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-nitroglycerin-ointment",
+    "generic_name": "Nitroglycerin Ointment",
+    "rxcui": "1114466",
+    "dosage_form": "Ointment",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-14",
+    "last_update_date": "2026-04-14",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-haloperidol-decanoate-injection",
+    "generic_name": "Haloperidol Decanoate Injection",
+    "rxcui": "859867",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-01-09",
+    "last_update_date": "2026-01-09",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-pilocarpine-hydrochloride-ophthalmic-solution",
+    "generic_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+    "rxcui": null,
+    "dosage_form": "Ophthalmic Solution",
+    "therapeutic_category": [
+      "Ophthalmology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 5,
+    "first_posted_date": "2026-03-24",
+    "last_update_date": "2026-03-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-methylphenidate-film-extended-release",
+    "generic_name": "Methylphenidate Film, Extended Release",
+    "rxcui": "753436",
+    "dosage_form": "Film, Extended Release",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2025-02-28",
+    "last_update_date": "2026-10-16",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-riboflavin-5-phosphate-ophthalmic-solution",
+    "generic_name": "Riboflavin 5-phosphate  Ophthalmic Solution",
+    "rxcui": "1925825",
+    "dosage_form": "Ophthalmic Solution",
+    "therapeutic_category": [
+      "Ophthalmology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-20",
+    "last_update_date": "2026-01-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lamivudine-oral-solution",
+    "generic_name": "Lamivudine Oral Solution",
+    "rxcui": "152931",
+    "dosage_form": "Oral Solution",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-16",
+    "last_update_date": "2026-11-16",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lorlatinib-tablet",
+    "generic_name": "Lorlatinib Tablet",
+    "rxcui": "2103169",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-06-15",
+    "last_update_date": "2026-06-15",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-bacitracin-ophthalmic-ointment",
+    "generic_name": "Bacitracin Ophthalmic Ointment",
+    "rxcui": null,
+    "dosage_form": "Ophthalmic Ointment",
+    "therapeutic_category": [
+      "Anti-Infective",
+      "Ophthalmology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2025-03-03",
+    "last_update_date": "2026-10-23",
+    "resolved_date": null,
+    "shortage_reason": "Discontinuation of the manufacture of the drug",
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-pentamidine-isethionate-injection",
+    "generic_name": "Pentamidine Isethionate Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-03-23",
+    "last_update_date": "2026-03-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-mesalamine-capsule-extended-release",
+    "generic_name": "Mesalamine Capsule, Extended Release",
+    "rxcui": "206791",
+    "dosage_form": "Capsule, Extended Release",
+    "therapeutic_category": [
+      "Gastroenterology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-08-25",
+    "last_update_date": "2026-09-16",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sterile-water-irrigant",
+    "generic_name": "Sterile Water Irrigant",
+    "rxcui": "150985",
+    "dosage_form": "Irrigant",
+    "therapeutic_category": [
+      "Gastroenterology",
+      "Other",
+      "Pediatric"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 9,
+    "first_posted_date": "2023-04-28",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Discontinuation of the manufacture of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-aprepitant-oral-powder-for-suspension",
+    "generic_name": "Aprepitant Oral Powder for Suspension",
+    "rxcui": "403810",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Gastroenterology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-08",
+    "last_update_date": "2026-04-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-emtricitabine-oral-solution",
+    "generic_name": "Emtricitabine Oral Solution",
+    "rxcui": "403875",
+    "dosage_form": "Oral Solution",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-06-17",
+    "last_update_date": "2026-06-17",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dapsone-gel",
+    "generic_name": "Dapsone Gel",
+    "rxcui": "1741905",
+    "dosage_form": "Gel",
+    "therapeutic_category": [
+      "Dermatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-03-27",
+    "last_update_date": "2026-03-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-rifampin-capsule",
+    "generic_name": "Rifampin Capsule",
+    "rxcui": "198201",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 9,
+    "first_posted_date": "2021-12-22",
+    "last_update_date": "2026-11-03",
+    "resolved_date": null,
+    "shortage_reason": "Discontinuation of the manufacture of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-podofilox-topical-gel",
+    "generic_name": "Podofilox Topical Gel",
+    "rxcui": null,
+    "dosage_form": "Topical Gel",
+    "therapeutic_category": [
+      "Dermatology",
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-28",
+    "last_update_date": "2026-01-28",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-rivastigmine-film-extended-release",
+    "generic_name": "Rivastigmine Film, Extended Release",
+    "rxcui": "725021",
+    "dosage_form": "Film, Extended Release",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-18",
+    "last_update_date": "2026-09-18",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-conivaptan-hydrochloride-injection",
+    "generic_name": "Conivaptan Hydrochloride Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2022-03-14",
+    "last_update_date": "2026-11-17",
+    "resolved_date": null,
+    "shortage_reason": "Delay in shipping of the drug",
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sodium-oxybate-solution",
+    "generic_name": "Sodium Oxybate Solution",
+    "rxcui": null,
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2025-12-29",
+    "last_update_date": "2025-12-29",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-valproate-sodium-injection",
+    "generic_name": "Valproate Sodium Injection",
+    "rxcui": "1099648",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2020-12-30",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": "Demand increase for the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-carbamazepine-capsule-extended-release",
+    "generic_name": "Carbamazepine Capsule, Extended Release",
+    "rxcui": "200131",
+    "dosage_form": "Capsule, Extended Release",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2025-12-19",
+    "last_update_date": "2025-12-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-oseltamivir-phosphate-powder-for-suspension",
+    "generic_name": "Oseltamivir Phosphate Powder, for Suspension",
+    "rxcui": "261315",
+    "dosage_form": "Powder, For Suspension",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-20",
+    "last_update_date": "2026-11-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-glycerol-phenylbutyrate-oral-liquid",
+    "generic_name": "Glycerol Phenylbutyrate Oral Liquid",
+    "rxcui": "1368453",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Inborn Errors"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-09-01",
+    "last_update_date": "2026-09-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-felodipine-tablet-extended-release",
+    "generic_name": "Felodipine Tablet, Extended Release",
+    "rxcui": "402695",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-10-07",
+    "last_update_date": "2026-10-07",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-fluocinonide-ointment",
+    "generic_name": "Fluocinonide Ointment",
+    "rxcui": "103456",
+    "dosage_form": "Ointment",
+    "therapeutic_category": [
+      "Dermatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-10-02",
+    "last_update_date": "2026-10-02",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-vigabatrin-tablet",
+    "generic_name": "Vigabatrin Tablet",
+    "rxcui": "199521",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-10-16",
+    "last_update_date": "2026-10-16",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-donepezil-hydrochloride-memantine-hydrochloride-capsule-extended-release",
+    "generic_name": "Donepezil Hydrochloride; Memantine Hydrochloride Capsule, Extended Release",
+    "rxcui": "1599803",
+    "dosage_form": "Capsule, Extended Release",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-06-15",
+    "last_update_date": "2026-06-15",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-riluzole-oral-suspension",
+    "generic_name": "Riluzole Oral Suspension",
+    "rxcui": "2058147",
+    "dosage_form": "Oral Suspension",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2024-01-26",
+    "last_update_date": "2026-11-02",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-irinotecan-hydrochloride-injection",
+    "generic_name": "Irinotecan Hydrochloride Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-02-24",
+    "last_update_date": "2026-02-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-progesterone-vaginal-gel",
+    "generic_name": "Progesterone Vaginal Gel",
+    "rxcui": "153579",
+    "dosage_form": "Vaginal Gel",
+    "therapeutic_category": [
+      "Urology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-03-27",
+    "last_update_date": "2026-03-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ramelteon-tablet",
+    "generic_name": "Ramelteon Tablet",
+    "rxcui": "577348",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-03-19",
+    "last_update_date": "2026-03-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-sulconazole-nitrate-solution",
+    "generic_name": "Sulconazole Nitrate Solution",
+    "rxcui": "208118",
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Dermatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-05-08",
+    "last_update_date": "2026-05-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-triamcinolone-acetonide-injection",
+    "generic_name": "Triamcinolone Acetonide Injection",
+    "rxcui": "1086259",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Ophthalmology"
+    ],
+    "status": "resolved",
+    "presentation_statuses": [
+      "resolved"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2021-09-27",
+    "last_update_date": "2026-07-31",
+    "resolved_date": "2026-07-31",
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-calcitriol-capsule",
+    "generic_name": "Calcitriol Capsule",
+    "rxcui": "308867",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2025-12-04",
+    "last_update_date": "2025-12-04",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-hydroxychloroquine-sulfate-tablet",
+    "generic_name": "Hydroxychloroquine Sulfate Tablet",
+    "rxcui": "979092",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective",
+      "Other",
+      "Rheumatology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-05",
+    "last_update_date": "2026-01-05",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-furosemide-oral-solution",
+    "generic_name": "Furosemide Oral Solution",
+    "rxcui": "197730",
+    "dosage_form": "Oral Solution",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-03-31",
+    "last_update_date": "2026-10-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-melphalan-hydrochloride-injection",
+    "generic_name": "Melphalan Hydrochloride Injection",
+    "rxcui": "311487",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-16",
+    "last_update_date": "2026-09-16",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-clindamycin-hydrochloride-capsule",
+    "generic_name": "Clindamycin Hydrochloride Capsule",
+    "rxcui": "197518",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-02-25",
+    "last_update_date": "2026-02-25",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-decitabine-injection",
+    "generic_name": "Decitabine Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-02-20",
+    "last_update_date": "2026-02-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-valrubicin-solution",
+    "generic_name": "Valrubicin Solution",
+    "rxcui": "262063",
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-13",
+    "last_update_date": "2026-11-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-somatropin-injection",
+    "generic_name": "Somatropin Injection",
+    "rxcui": "241975",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-13",
+    "last_update_date": "2026-11-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-olipudase-alfa-rpcp-injection",
+    "generic_name": "Olipudase alfa-rpcp Injection",
+    "rxcui": "2610411",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-11-16",
+    "last_update_date": "2026-11-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-fulvestrant-injection",
+    "generic_name": "Fulvestrant Injection",
+    "rxcui": "727762",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-08-14",
+    "last_update_date": "2026-08-14",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-tiagabine-hydrochloride-tablet",
+    "generic_name": "Tiagabine Hydrochloride Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-04-15",
+    "last_update_date": "2026-04-15",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-icatibant-acetate-injection",
+    "generic_name": "Icatibant Acetate Injection",
+    "rxcui": "1148141",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-05-07",
+    "last_update_date": "2026-05-07",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-imipenem-anhydrous-cilastatin-and-relebactam-anhydrous-injection",
+    "generic_name": "Imipenem Anhydrous, Cilastatin, and Relebactam Anhydrous Injection",
+    "rxcui": "2184142",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-09",
+    "last_update_date": "2026-09-09",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-hydromorphone-hydrochloride-suppository",
+    "generic_name": "Hydromorphone Hydrochloride Suppository",
+    "rxcui": "897749",
+    "dosage_form": "Suppository",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-hydrocortisone-acetate-suppository",
+    "generic_name": "Hydrocortisone Acetate Suppository",
+    "rxcui": "1291082",
+    "dosage_form": "Suppository",
+    "therapeutic_category": [
+      "Analgesia/Addiction",
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-frovatriptan-succinate-tablet",
+    "generic_name": "Frovatriptan Succinate Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-02-24",
+    "last_update_date": "2026-02-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-azithromycin-tablet",
+    "generic_name": "Azithromycin Tablet",
+    "rxcui": "105260",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-04-09",
+    "last_update_date": "2026-04-09",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-alteplase-injection",
+    "generic_name": "Alteplase Injection",
+    "rxcui": "1804799",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular",
+      "Hematology",
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-05-21",
+    "last_update_date": "2026-05-21",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-echothiophate-iodide-ophthalmic-solution",
+    "generic_name": "Echothiophate Iodide Ophthalmic Solution",
+    "rxcui": "205739",
+    "dosage_form": "Ophthalmic Solution",
+    "therapeutic_category": [
+      "Ophthalmology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2019-09-24",
+    "last_update_date": "2026-11-02",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lopinavir-and-ritonavir-oral-solution",
+    "generic_name": "Lopinavir and Ritonavir Oral Solution",
+    "rxcui": "311369",
+    "dosage_form": "Oral Solution",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-24",
+    "last_update_date": "2026-07-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-imipenem-and-cilastatin-injection",
+    "generic_name": "Imipenem and Cilastatin Injection",
+    "rxcui": "1726204",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-08",
+    "last_update_date": "2026-01-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-etravirine-tablet",
+    "generic_name": "Etravirine Tablet",
+    "rxcui": "754761",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-04-28",
+    "last_update_date": "2026-04-28",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-lamivudine-tablet",
+    "generic_name": "Lamivudine Tablet",
+    "rxcui": "152931",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-10-19",
+    "last_update_date": "2026-10-19",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-albuterol-sulfate-solution",
+    "generic_name": "Albuterol Sulfate Solution",
+    "rxcui": "245314",
+    "dosage_form": "Solution",
+    "therapeutic_category": [
+      "Pediatric",
+      "Pulmonary/Allergy"
+    ],
+    "status": "resolved",
+    "presentation_statuses": [
+      "resolved"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2022-10-25",
+    "last_update_date": "2026-08-27",
+    "resolved_date": "2026-08-27",
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-idelalisib-tablet",
+    "generic_name": "Idelalisib Tablet",
+    "rxcui": "1544465",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-04-07",
+    "last_update_date": "2026-04-07",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-fosaprepitant-dimeglumine-injection",
+    "generic_name": "Fosaprepitant Dimeglumine Injection",
+    "rxcui": "1731077",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Gastroenterology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-08",
+    "last_update_date": "2026-04-08",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ciprofloxacin-hydrochloride-and-hydrocortisone-otic-suspension-drops",
+    "generic_name": "Ciprofloxacin Hydrochloride and Hydrocortisone Otic Suspension/Drops",
+    "rxcui": "213320",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-10-30",
+    "last_update_date": "2026-10-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-palovarotene-capsule",
+    "generic_name": "Palovarotene Capsule",
+    "rxcui": "2663960",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Musculoskeletal"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-08-31",
+    "last_update_date": "2026-08-31",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-leuprolide-acetate-injection",
+    "generic_name": "Leuprolide Acetate Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-10-20",
+    "last_update_date": "2026-10-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-tazemetostat-hydrobromide-tablet",
+    "generic_name": "Tazemetostat Hydrobromide Tablet",
+    "rxcui": "2274384",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-03-27",
+    "last_update_date": "2026-03-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-insulin-lispro-injection",
+    "generic_name": "Insulin Lispro Injection",
+    "rxcui": "242120",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-01",
+    "last_update_date": "2026-09-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-neostigmine-methylsulfate-injection",
+    "generic_name": "Neostigmine Methylsulfate Injection",
+    "rxcui": "311935",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-12",
+    "last_update_date": "2026-01-12",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-palbociclib-capsule",
+    "generic_name": "Palbociclib Capsule",
+    "rxcui": "1601380",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-04-22",
+    "last_update_date": "2026-04-22",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-benztropine-mesylate-injection",
+    "generic_name": "Benztropine Mesylate Injection",
+    "rxcui": "885205",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Neurology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-27",
+    "last_update_date": "2026-01-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-bendamustine-hydrochloride-injection-solution",
+    "generic_name": "Bendamustine Hydrochloride Injection, Solution",
+    "rxcui": "1805001",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-isocarboxazid-tablet",
+    "generic_name": "Isocarboxazid Tablet",
+    "rxcui": "104837",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Psychiatry"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-16",
+    "last_update_date": "2026-08-06",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-potassium-chloride-sodium-chloride-calcium-chloride-and-magnesium-chloride-injec",
+    "generic_name": "Potassium Chloride, Sodium Chloride, Calcium Chloride, and Magnesium Chloride Injection, Solution",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-08-31",
+    "last_update_date": "2026-08-31",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-belladonna-and-opium-suppository",
+    "generic_name": "Belladonna and Opium Suppository",
+    "rxcui": "312104",
+    "dosage_form": "Suppository",
+    "therapeutic_category": [
+      "Analgesia/Addiction"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-07-23",
+    "last_update_date": "2026-07-23",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-doxercalciferol-injection",
+    "generic_name": "Doxercalciferol Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2025-12-10",
+    "last_update_date": "2025-12-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ritonavir-oral-powder",
+    "generic_name": "Ritonavir Oral Powder",
+    "rxcui": "152971",
+    "dosage_form": "Oral Powder",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-24",
+    "last_update_date": "2026-07-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ivabradine-hydrochloride-tablet",
+    "generic_name": "Ivabradine Hydrochloride Tablet",
+    "rxcui": "1649485",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-03-24",
+    "last_update_date": "2026-03-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-demeclocycline-hydrochloride-tablet",
+    "generic_name": "Demeclocycline Hydrochloride Tablet",
+    "rxcui": "905341",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-18",
+    "last_update_date": "2026-11-18",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-doxylamine-succinate-and-pyridoxine-hydrochloride-tablet-delayed-release",
+    "generic_name": "Doxylamine Succinate and Pyridoxine  Hydrochloride Tablet, Delayed Release",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-12",
+    "last_update_date": "2026-01-12",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ritonavir-tablet",
+    "generic_name": "Ritonavir Tablet",
+    "rxcui": "152971",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-24",
+    "last_update_date": "2026-07-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-piperacillin-and-tazobactam-injection",
+    "generic_name": "Piperacillin and Tazobactam Injection",
+    "rxcui": "1659131",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-01-20",
+    "last_update_date": "2026-01-20",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-micafungin-sodium-injection",
+    "generic_name": "Micafungin Sodium Injection",
+    "rxcui": null,
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-09-11",
+    "last_update_date": "2026-09-11",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-glycopyrrolate-injection",
+    "generic_name": "Glycopyrrolate Injection",
+    "rxcui": "238212",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 4,
+    "first_posted_date": "2026-07-30",
+    "last_update_date": "2026-07-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-mycophenolate-mofetil-injectable",
+    "generic_name": "Mycophenolate Mofetil  Injectable",
+    "rxcui": "311881",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Transplant"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-24",
+    "last_update_date": "2026-11-24",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-propranolol-hydrochloride-injection",
+    "generic_name": "Propranolol Hydrochloride Injection",
+    "rxcui": "856443",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2023-10-31",
+    "last_update_date": "2026-11-03",
+    "resolved_date": null,
+    "shortage_reason": "Delay in shipping of the drug",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-semaglutide-tablet",
+    "generic_name": "Semaglutide Tablet",
+    "rxcui": "2200644",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 3,
+    "first_posted_date": "2026-06-04",
+    "last_update_date": "2026-06-04",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-desflurane-liquid-for-inhalation",
+    "generic_name": "Desflurane Liquid for Inhalation",
+    "rxcui": "562366",
+    "dosage_form": null,
+    "therapeutic_category": [
+      "Anesthesia"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-07-02",
+    "last_update_date": "2026-07-02",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-pindolol-tablet",
+    "generic_name": "Pindolol Tablet",
+    "rxcui": "198104",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 2,
+    "first_posted_date": "2026-01-30",
+    "last_update_date": "2026-01-30",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-iron-sucrose-injection",
+    "generic_name": "Iron Sucrose Injection",
+    "rxcui": "1741261",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Hematology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-05-21",
+    "last_update_date": "2026-05-21",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-chlorothiazide-oral-suspension",
+    "generic_name": "Chlorothiazide Oral Suspension",
+    "rxcui": "213439",
+    "dosage_form": "Oral Suspension",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-02-10",
+    "last_update_date": "2026-02-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-triamcinolone-hexacetonide-injection",
+    "generic_name": "Triamcinolone Hexacetonide Injection",
+    "rxcui": "2539176",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Rheumatology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2021-05-04",
+    "last_update_date": "2026-09-15",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-pentostatin-injection",
+    "generic_name": "Pentostatin Injection",
+    "rxcui": "105607",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Oncology"
+    ],
+    "status": "currently_in_shortage",
+    "presentation_statuses": [
+      "currently_in_shortage"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-08-27",
+    "last_update_date": "2026-11-09",
+    "resolved_date": null,
+    "shortage_reason": "Other",
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-dehydrated-alcohol-injection-solution",
+    "generic_name": "Dehydrated Alcohol Injection, Solution",
+    "rxcui": "2048982",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-05-27",
+    "last_update_date": "2026-05-27",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-gemfibrozil-tablet",
+    "generic_name": "Gemfibrozil Tablet",
+    "rxcui": null,
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-02-10",
+    "last_update_date": "2026-02-10",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-polyethylene-glycol-3350-sodium-ascorbate-sodium-sulfate-anhydrous-ascorbic-acid",
+    "generic_name": "Polyethylene glycol 3350, Sodium Ascorbate, Sodium Sulfate Anhydrous, Ascorbic Acid, Sodium Chloride, and Potassium Chloride  Oral Solution",
+    "rxcui": "2045233",
+    "dosage_form": "Oral Solution",
+    "therapeutic_category": [
+      "Gastroenterology"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-08-13",
+    "last_update_date": "2026-08-13",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-insulin-lispro-protamine-and-insulin-lispro-injection",
+    "generic_name": "Insulin Lispro Protamine and Insulin Lispro Injection",
+    "rxcui": "847252",
+    "dosage_form": "Injection",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-09-01",
+    "last_update_date": "2026-09-01",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-crinecerfont-capsule",
+    "generic_name": "Crinecerfont Capsule",
+    "rxcui": null,
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Endocrinology/Metabolism"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-28",
+    "last_update_date": "2026-04-28",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "probable",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-rifapentine-tablet-film-coated",
+    "generic_name": "Rifapentine Tablet, Film Coated",
+    "rxcui": "242671",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Anti-Infective"
+    ],
+    "status": "resolved",
+    "presentation_statuses": [
+      "resolved"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2020-03-25",
+    "last_update_date": "2026-08-06",
+    "resolved_date": "2026-08-06",
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-abacavir-sulfate-oral-solution",
+    "generic_name": "Abacavir Sulfate Oral Solution",
+    "rxcui": "213461",
+    "dosage_form": "Oral Solution",
+    "therapeutic_category": [
+      "Antiviral"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-16",
+    "last_update_date": "2026-11-16",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-ursodiol-capsule",
+    "generic_name": "Ursodiol Capsule",
+    "rxcui": "858747",
+    "dosage_form": "Capsule",
+    "therapeutic_category": [
+      "Other"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-04-06",
+    "last_update_date": "2026-04-06",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  },
+  {
+    "event_id": "GA01-tadalafil-tablet",
+    "generic_name": "Tadalafil Tablet",
+    "rxcui": "849866",
+    "dosage_form": "Tablet",
+    "therapeutic_category": [
+      "Cardiovascular"
+    ],
+    "status": "to_be_discontinued",
+    "presentation_statuses": [
+      "to_be_discontinued"
+    ],
+    "presentation_count": 1,
+    "first_posted_date": "2026-11-05",
+    "last_update_date": "2026-11-05",
+    "resolved_date": null,
+    "shortage_reason": null,
+    "sole_source_stated": false,
+    "confidence": "verified",
+    "source_id": "openfda_shortages",
+    "source_url": "https://api.fda.gov/drug/shortages.json"
+  }
+]

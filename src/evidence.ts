@@ -296,6 +296,50 @@ export function evidenceForSnapshot(
   );
 }
 
+/** An exposure assessment (Pearls Evolution): the claim is the counts
+ *  of what the matching found in this snapshot — never a prediction
+ *  about availability, never a purchasing recommendation. */
+export function evidenceForExposure(
+  snap: LoadedSnapshot,
+  counts: {
+    products_reviewed: number;
+    potential_match: number;
+    review_required: number;
+    identifier_conflict: number;
+    no_match_identified: number;
+  },
+  presentationCount: number,
+  extraLimitations: string[] = []
+): EvidenceRecord {
+  return baseEvidence(
+    snap,
+    `${counts.products_reviewed} supplied product${counts.products_reviewed === 1 ? "" : "s"} assessed against the ${snap.snapshot.snapshot_date} snapshot: ` +
+      `${counts.potential_match} potential match${counts.potential_match === 1 ? "" : "es"}, ` +
+      `${counts.review_required} requiring review, ` +
+      `${counts.identifier_conflict} identifier conflict${counts.identifier_conflict === 1 ? "" : "s"}, ` +
+      `${counts.no_match_identified} with no match identified`,
+    sourceNames(snap.snapshot),
+    {
+      event_id: null,
+      source_id: "GA-01 snapshot",
+      source_url: null,
+      source_urls: sourceUrls(snap.snapshot),
+    },
+    { first_reported: null, last_updated: latestSourceUpdate(snap.snapshot) },
+    [
+      "Snapshot schema validated",
+      `Presentation records validated (${presentationCount} records)`,
+      "Matching applied per the five-level hierarchy (identifier, product+presentation, manufacturer+product, ingredient+strength+form, possible match)",
+      "Source references preserved per finding",
+    ],
+    [
+      "A potential match identifies documented overlap between the supplied product list and this snapshot's records. It does not establish that the organization will run out of a medication.",
+      "No match identified means no corresponding record was found in this snapshot. It does not establish product availability or absence of supply risk.",
+      ...extraLimitations,
+    ]
+  );
+}
+
 /**
  * The defensible attestation sentence. Form (ATTESTATION.md §5):
  * "On <date>, Pearls retrieved and validated a record from <source>

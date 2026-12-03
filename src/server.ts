@@ -45,6 +45,7 @@ import {
   RESOURCE_MIME_TYPE,
 } from "@modelcontextprotocol/ext-apps/server";
 import { getDrugShortageRecord, getDrugShortageById, getShortageSnapshot, searchShortages } from "./shortages.js";
+import { assessProductExposure, generateExposureReport, parseProductsCsv } from "./exposure.js";
 import { attestationStatement, type EvidenceRecord } from "./evidence.js";
 import { SERVER_INSTRUCTIONS, STATUS_VALUES } from "./pearls.js";
 
@@ -197,6 +198,119 @@ const snapshotOutputSchema = z.object({
     ])
     .optional(),
   found: z.boolean().optional(),
+});
+
+// Pearls Evolution (Phase 0, branch-only): exposure findings. Matched
+// records and findings are loose objects — core fields declared, the
+// rest passes through (same passthrough approach as eventSchema).
+const matchedRecordSchema = z.looseObject({
+  event_id: z.string(),
+  presentation_event_id: z.string(),
+  generic_name: z.string(),
+  status: z.string(),
+  source_id: z.string(),
+  source_name: z.string(),
+  match_level: z.number(),
+  matching_method: z.string(),
+});
+
+const findingSchema = z.looseObject({
+  product: z.looseObject({ name: z.string() }),
+  review_status: z.string(),
+  match_level: z.union([z.number(), z.null()]),
+  matching_method: nullableString,
+  matched_record: z.union([matchedRecordSchema, z.null()]),
+  matches: z.array(matchedRecordSchema),
+  matches_total: z.number(),
+  snapshot_id: z.string(),
+  snapshot_date: z.string(),
+  note: z.string(),
+});
+
+const bySourceSchema = z.record(
+  z.string(),
+  z.object({
+    source_name: z.string(),
+    potential_match: z.number(),
+    review_required: z.number(),
+    identifier_conflict: z.number(),
+  })
+);
+
+const assessOutputSchema = z.object({
+  kind: z.string(),
+  success: z.boolean(),
+  error: z.string().optional(),
+  ...commonShape,
+  products_reviewed: z.number().optional(),
+  counts: z
+    .object({
+      potential_match: z.number(),
+      review_required: z.number(),
+      identifier_conflict: z.number(),
+      no_match_identified: z.number(),
+    })
+    .optional(),
+  by_source: bySourceSchema.optional(),
+  findings: z.array(findingSchema).optional(),
+  methodology: z.string().optional(),
+  boundary: z.string().optional(),
+  limitations: z.array(z.string()).optional(),
+});
+
+const reportOutputSchema = z.object({
+  kind: z.string(),
+  success: z.boolean(),
+  error: z.string().optional(),
+  ...commonShape,
+  report_title: z.string().optional(),
+  organization: nullableString.optional(),
+  findings_snapshot_date: nullableString.optional(),
+  products_reviewed: z.number().optional(),
+  counts: z
+    .object({
+      potential_match: z.number(),
+      require_investigation: z.number(),
+      identifier_conflict: z.number(),
+      no_match_identified: z.number(),
+    })
+    .optional(),
+  by_source: bySourceSchema.optional(),
+  findings: z.array(findingSchema).optional(),
+  methodology: z.string().optional(),
+  boundary: z.string().optional(),
+  limitations: z.array(z.string()).optional(),
+});
+
+const productInputSchema = z.object({
+  name: z
+    .string()
+    .min(1)
+    .describe("Product name as it appears in the organization's catalog, e.g. 'Atropine Sulfate Injection'. Required."),
+  ndc: z
+    .string()
+    .optional()
+    .describe("Package NDC, dashed (e.g. '50458-575-01') or 11-digit. Enables Level 1 exact identifier matching."),
+  manufacturer: z
+    .string()
+    .optional()
+    .describe("Manufacturer or labeler name, e.g. 'Janssen Pharmaceuticals'. Enables Level 3 matching and identifier-conflict detection."),
+  strength: z
+    .string()
+    .optional()
+    .describe("Strength as supplied, e.g. '155 mg', '1 mg/1 mL', '2g/100mL'. Enables Level 2 and Level 4 matching."),
+  dosage_form: z
+    .string()
+    .optional()
+    .describe("Dosage form, e.g. 'Injection', 'Tablet', 'Capsule, Extended Release'. Enables Level 2 and Level 4 matching."),
+  inventory_quantity: z
+    .number()
+    .optional()
+    .describe("Inventory quantity from the catalog. Carried into the finding as supplied context; never used to make purchasing recommendations."),
+  open_purchase_orders: z
+    .number()
+    .optional()
+    .describe("Open purchase order count from the catalog. Carried into the finding as supplied context only."),
 });
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, openWorldHint: false } as const;
@@ -472,6 +586,95 @@ function createServer() {
           },
         ],
         structuredContent: { kind, data: resolved },
+      };
+    }
+  );
+
+  // 5 — Assess product exposure (Pearls Evolution, data tool: NO template)
+  server.registerTool(
+    "assess_product_exposure",
+    {
+      title: "Assess product exposure",
+      description:
+        "Compare an organization's supplied drug product list against the latest weekly drug shortage snapshot and return evidence-linked exposure findings. Supply either products (array of {name (required), ndc, manufacturer, strength, dosage_form, inventory_quantity, open_purchase_orders}) or csv (a CSV string with a header row; recognized columns: product name, NDC, manufacturer, strength, dosage form, inventory quantity, open purchase orders). Matching follows a five-level hierarchy, strongest first: (1) exact identifier match on NDC; (2) exact product and presentation match on name, strength, and dosage form; (3) manufacturer and product match; (4) ingredient, strength, and dosage-form match; (5) possible match requiring human review. Levels are not equivalent — a drug can be reported in one presentation and not another. Each finding carries the supplied product, match level and matching method, the matched shortage record (generic name, presentation, package NDC, company, status, source dates), source, retrieval date, snapshot id and date, and a review status: potential_match, review_required, identifier_conflict (the supplied NDC matches a record that disagrees with the supplied catalog information), or no_match_identified. A potential match identifies documented overlap between the supplied list and this snapshot's records; it does not establish that the organization will run out of a medication. No match identified means no corresponding record was found in this snapshot; it does not establish product availability or absence of supply risk. FDA and ASHP counts are kept separate and never merged. This tool does not predict shortages and does not recommend purchasing. Research context, not clinical guidance. Use generate_exposure_report to format these findings into a report.",
+      inputSchema: z.object({
+        products: z
+          .array(productInputSchema)
+          .optional()
+          .describe("The organization's product list. Each product needs a name; ndc, manufacturer, strength, and dosage_form enable stronger match levels."),
+        csv: z
+          .string()
+          .optional()
+          .describe("Alternative input: the product list as a CSV string with a header row (product name, NDC, manufacturer, strength, dosage form, inventory quantity, open purchase orders)."),
+      }),
+      outputSchema: assessOutputSchema.shape,
+      annotations: READ_ONLY,
+      _meta: {
+        "openai/toolInvocation/invoking": "Checking the snapshot",
+        "openai/toolInvocation/invoked": "Exposure assessment ready",
+      },
+    },
+    async ({ products, csv }: { products?: Array<Record<string, unknown>>; csv?: string }) => {
+      const list: Array<Record<string, unknown>> = [...(products || [])];
+      let csvErrors: string[] = [];
+      if (typeof csv === "string" && csv.trim().length > 0) {
+        const parsed = parseProductsCsv(csv);
+        csvErrors = parsed.errors;
+        list.push(...(parsed.products as unknown as Array<Record<string, unknown>>));
+      }
+      if (list.length === 0) {
+        const detail = csvErrors.length > 0 ? ` ${csvErrors.join(" ")}` : "";
+        return {
+          isError: true,
+          content: [
+            {
+              type: "text" as const,
+              text: `No products were supplied to assess. Provide products (an array with at least a name per product) or csv (a CSV string with a product name column).${detail}`,
+            },
+          ],
+        };
+      }
+      const r = assessProductExposure(
+        list as unknown as Parameters<typeof assessProductExposure>[0],
+        csvErrors
+      );
+      return {
+        content: [{ type: "text" as const, text: r.text }],
+        structuredContent: r.structured,
+        ...(r.isError ? { isError: true } : {}),
+      };
+    }
+  );
+
+  // 6 — Generate exposure report (Pearls Evolution, data tool: NO template)
+  server.registerTool(
+    "generate_exposure_report",
+    {
+      title: "Generate exposure report",
+      description:
+        "Format findings from assess_product_exposure into a Pearls Evolution Exposure Report: products reviewed, potential matches, findings requiring investigation, identifier conflicts, no-match findings, and the per-product findings with their evidence (matched record, source, retrieval date, snapshot). Parameter: findings (required) — the findings array returned by assess_product_exposure; organization (optional) — a label for the report header. The report identifies potential exposure from documented information in the Pearls weekly snapshot. It does not predict shortages and does not recommend purchasing. No match identified does not establish product availability or absence of supply risk. This tool formats supplied findings; it does not re-run matching — call assess_product_exposure first, and re-run it when a newer snapshot lands. Research context, not clinical guidance.",
+      inputSchema: z.object({
+        findings: z
+          .array(z.looseObject({}))
+          .describe("The findings array returned by assess_product_exposure (structuredContent.findings). Each finding must carry product.name and review_status."),
+        organization: z
+          .string()
+          .optional()
+          .describe("Optional organization label for the report header."),
+      }),
+      outputSchema: reportOutputSchema.shape,
+      annotations: READ_ONLY,
+      _meta: {
+        "openai/toolInvocation/invoking": "Building the report",
+        "openai/toolInvocation/invoked": "Exposure report ready",
+      },
+    },
+    async ({ findings, organization }: { findings: unknown[]; organization?: string }) => {
+      const r = generateExposureReport(findings, organization);
+      return {
+        content: [{ type: "text" as const, text: r.text }],
+        structuredContent: r.structured,
+        ...(r.isError ? { isError: true } : {}),
       };
     }
   );

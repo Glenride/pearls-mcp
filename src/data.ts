@@ -284,6 +284,128 @@ export function totalsBlock(snapshot: WeeklySnapshot, events: ShortageEvent[]) {
   };
 }
 
+// --- Presentation-grain records (Pearls Evolution, additive) ---
+//
+// The events file is drug-grain: no NDC, no manufacturer, no strength.
+// Those identity fields live in presentation_status.json in the same
+// dated snapshot dir (package_ndc, company_name, presentation string).
+// Loaded lazily, only by the exposure tools — the existing tools never
+// read this file, so their behavior is unchanged whether it exists or
+// not. Presentation event_ids carry a date suffix
+// ("GA01-...-MM/DD/YYYY"); stripping it yields the parent event_id in
+// shortage_events.json (verified 1577/1577 on the 2026-11-30 snapshot).
+
+export interface PresentationRecord {
+  /** Presentation-grain id, e.g. "GA01-rivaroxaban-for-suspension-09/18/2026". */
+  event_id: string;
+  generic_name: string;
+  rxcui?: string;
+  dosage_form?: string | null;
+  status: string;
+  first_posted_date?: string;
+  last_update_date?: string;
+  resolved_date?: string | null;
+  shortage_reason?: string | null;
+  company_name?: string;
+  /** e.g. "Xarelto, For Suspension, 155 mg (NDC 50458-575-01)". */
+  presentation?: string;
+  package_ndc?: string;
+  source_id?: string;
+  source_url?: string;
+}
+
+export interface LoadedPresentations {
+  ok: true;
+  presentations: PresentationRecord[];
+  /** Per-source retrieval date from provenance.json, when present. */
+  retrievedAtBySource: Record<string, string>;
+  warnings: string[];
+}
+
+export type PresentationsResult =
+  | LoadedPresentations
+  | { ok: false; error: string };
+
+const presentationsCache = new Map<string, PresentationsResult>();
+
+/**
+ * Load presentation_status.json (+ provenance retrieval dates) for the
+ * snapshot dir `snap` resolved to. Returns an error — never a partial
+ * or invented substitute — when the file is missing or unparsable, so
+ * the exposure tools can say plainly that presentation-level matching
+ * is unavailable instead of silently degrading.
+ */
+export function ensurePresentations(snap: LoadedSnapshot): PresentationsResult {
+  const root = snapshotsDir();
+  const key = `${root}/${snap.dirName}/presentations`;
+  const hit = presentationsCache.get(key);
+  if (hit) return hit;
+
+  let raw: unknown;
+  try {
+    raw = JSON.parse(readFileSync(join(root, snap.dirName, "presentation_status.json"), "utf8"));
+  } catch {
+    const result: PresentationsResult = {
+      ok: false,
+      error: `presentation_status.json in ${snap.dirName} is missing or unparsable`,
+    };
+    presentationsCache.set(key, result);
+    return result;
+  }
+  if (!Array.isArray(raw)) {
+    const result: PresentationsResult = {
+      ok: false,
+      error: `presentation_status.json in ${snap.dirName} is not an array`,
+    };
+    presentationsCache.set(key, result);
+    return result;
+  }
+  const warnings: string[] = [];
+  const presentations: PresentationRecord[] = [];
+  let dropped = 0;
+  for (const p of raw) {
+    if (!isRecord(p) || typeof p.event_id !== "string" || typeof p.generic_name !== "string") {
+      dropped++;
+      continue;
+    }
+    presentations.push(p as unknown as PresentationRecord);
+  }
+  if (dropped > 0) {
+    warnings.push(
+      `${dropped} presentation record(s) in ${snap.dirName} lacked an event_id or generic_name and were excluded from matching`
+    );
+  }
+
+  // Retrieval dates per source, when provenance.json carries them.
+  const retrievedAtBySource: Record<string, string> = {};
+  try {
+    const prov = JSON.parse(readFileSync(join(root, snap.dirName, "provenance.json"), "utf8"));
+    if (isRecord(prov) && Array.isArray(prov.retrievals)) {
+      for (const r of prov.retrievals) {
+        if (isRecord(r) && typeof r.source_id === "string" && typeof r.retrieved_at === "string") {
+          retrievedAtBySource[r.source_id] = r.retrieved_at;
+        }
+      }
+    }
+  } catch {
+    // Provenance is optional context; findings fall back to the
+    // record's own dates and the snapshot date.
+  }
+
+  const result: PresentationsResult = { ok: true, presentations, retrievedAtBySource, warnings };
+  presentationsCache.set(key, result);
+  return result;
+}
+
+/** Parent drug-grain event_id for a presentation-grain id. */
+export function parentEventId(presentationEventId: string): string {
+  const idx = presentationEventId.lastIndexOf("-");
+  if (idx > 0 && presentationEventId.slice(idx + 1).includes("/")) {
+    return presentationEventId.slice(0, idx);
+  }
+  return presentationEventId;
+}
+
 export function snapshotFooter(snapshot: WeeklySnapshot, fellBackFrom: string | null): string {
   const stale = isStale(snapshot.snapshot_date);
   const staleNote = stale
