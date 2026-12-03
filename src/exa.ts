@@ -26,8 +26,13 @@ export const EXA_NONE_OPTION = "none_of_these";
 
 const EXA_SEARCH_URL = "https://api.exa.ai/search";
 const EXA_TIMEOUT_MS = 15000;
-/** Exa choice questions accept 2–255 options; leave room for "none". */
-const MAX_CANDIDATES = 254;
+/**
+ * Exa caps one question's name + instructions + criteria at 5,000
+ * characters (verified live 2026-12-03: a 224-option question
+ * returns HTTP 400). Candidates are pre-filtered to a small set
+ * before the Decisions call; 20 short criteria fit comfortably.
+ */
+const MAX_CANDIDATES = 20;
 
 export interface ExaProposal {
   /** Snapshot generic name Exa picked, or null when it picked none. */
@@ -53,52 +58,41 @@ interface ChoiceAnswer {
   probabilities?: Record<string, number>;
 }
 
+function tokenSet(text: string): Set<string> {
+  return new Set(
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .split(" ")
+      .filter((t) => t.length >= 3)
+  );
+}
+
 /**
- * Ask Exa Decisions which candidate generic name a product name most
- * likely refers to. Returns null on refusal, error, timeout, or when
- * disabled — the caller proceeds without a proposal (fail-open).
+ * Rank candidate generics by token overlap with the evidence tokens
+ * (product name + search highlights), strongest first, capped so the
+ * Decisions question fits Exa's 5,000-character limit.
  */
-export async function proposeGenericMatch(
-  productName: string,
-  candidateGenericNames: string[],
-  fetchFn: FetchFn = fetch,
-  env: NodeJS.ProcessEnv = process.env
-): Promise<ExaProposal | null> {
-  const apiKey = (env.EXA_API_KEY || "").trim();
-  if (!apiKey) return null;
-
-  const candidates = [...new Set(candidateGenericNames.filter((c) => c && c.trim()))]
-    .slice(0, MAX_CANDIDATES);
-  if (candidates.length === 0) return null;
-
-  const criteria: Record<string, string> = {};
-  for (const c of candidates) {
-    criteria[c] = `The supplied product name is this drug (generic name: ${c}), including brand-name, salt-form, or packaging variants of it.`;
+export function shortlistCandidates(
+  allGenericNames: string[],
+  evidenceTokens: Set<string>
+): string[] {
+  const scored: Array<{ name: string; score: number }> = [];
+  for (const name of new Set(allGenericNames.filter((c) => c && c.trim()))) {
+    const tokens = tokenSet(name);
+    let score = 0;
+    for (const t of tokens) if (evidenceTokens.has(t)) score++;
+    if (score > 0) scored.push({ name, score });
   }
-  criteria[EXA_NONE_OPTION] =
-    "The supplied product name is a different drug from every listed generic name, or the evidence does not support any of them.";
+  scored.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+  return scored.slice(0, MAX_CANDIDATES).map((s) => s.name);
+}
 
-  const body = {
-    query: `${productName} drug generic name`,
-    type: "auto",
-    numResults: 5,
-    contents: { highlights: true },
-    decisions: {
-      decisionPrompt:
-        "Decide only which generic drug name the supplied product name refers to. " +
-        "Brand names map to their generic (for example, Versed is midazolam). " +
-        "Ignore shortage status entirely; this is name identity only.",
-      questions: {
-        match: {
-          type: "choice",
-          instructions: `Which generic drug name does "${productName}" refer to?`,
-          criteria,
-        },
-      },
-    },
-  };
-
-  let answer: ChoiceAnswer | undefined;
+async function exaPost(
+  apiKey: string,
+  body: unknown,
+  fetchFn: FetchFn
+): Promise<Record<string, unknown> | null> {
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), EXA_TIMEOUT_MS);
@@ -117,13 +111,86 @@ export async function proposeGenericMatch(
       clearTimeout(timer);
     }
     if (!res.ok) return null;
-    const data = (await res.json()) as {
-      decisions?: { answers?: Record<string, ChoiceAnswer> };
-    };
-    answer = data.decisions?.answers?.match;
+    return (await res.json()) as Record<string, unknown>;
   } catch {
     return null;
   }
+}
+
+/**
+ * Ask Exa Decisions which snapshot generic name a product name most
+ * likely refers to. Two steps: a plain search gathers evidence
+ * tokens (this is what lets a brand name like "Versed" reach its
+ * generic), the snapshot generics are shortlisted by token overlap,
+ * then a Decisions choice question picks among the shortlist.
+ * Returns null on refusal, error, timeout, or when disabled — the
+ * caller proceeds without a proposal (fail-open).
+ */
+export async function proposeGenericMatch(
+  productName: string,
+  allGenericNames: string[],
+  fetchFn: FetchFn = fetch,
+  env: NodeJS.ProcessEnv = process.env
+): Promise<ExaProposal | null> {
+  const apiKey = (env.EXA_API_KEY || "").trim();
+  if (!apiKey) return null;
+
+  const searchData = await exaPost(
+    apiKey,
+    {
+      query: `${productName} drug generic name`,
+      type: "auto",
+      numResults: 5,
+      contents: { highlights: true },
+    },
+    fetchFn
+  );
+  if (!searchData) return null;
+
+  const evidenceTokens = tokenSet(productName);
+  const results = (searchData.results as Array<{ highlights?: string[] }>) || [];
+  for (const r of results) {
+    for (const h of r.highlights || []) {
+      for (const t of tokenSet(h)) evidenceTokens.add(t);
+    }
+  }
+
+  const candidates = shortlistCandidates(allGenericNames, evidenceTokens);
+  if (candidates.length === 0) return null;
+
+  const criteria: Record<string, string> = {};
+  for (const c of candidates) {
+    criteria[c] = `The product is this drug: ${c} (including brand-name variants).`;
+  }
+  criteria[EXA_NONE_OPTION] =
+    "The product is a different drug from every listed generic name.";
+
+  const data = await exaPost(
+    apiKey,
+    {
+      query: `${productName} drug generic name`,
+      type: "auto",
+      numResults: 5,
+      contents: { highlights: true },
+      decisions: {
+        decisionPrompt:
+          "Decide only which generic drug name the supplied product name refers to. " +
+          "Brand names map to their generic (for example, Versed is midazolam). " +
+          "Ignore shortage status entirely; this is name identity only.",
+        questions: {
+          match: {
+            type: "choice",
+            instructions: `Which generic drug name does "${productName}" refer to?`,
+            criteria,
+          },
+        },
+      },
+    },
+    fetchFn
+  );
+  if (!data) return null;
+  const answer = (data.decisions as { answers?: Record<string, ChoiceAnswer> } | undefined)
+    ?.answers?.match;
 
   if (!answer || answer.type === "refusal" || typeof answer.choice !== "string") {
     return null;

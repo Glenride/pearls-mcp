@@ -18,14 +18,20 @@ import { assessProductExposureWithExa, type Finding } from "../src/exposure.js";
 process.env.PEARLS_SNAPSHOTS_DIR = join(PLUGIN_ROOT, "tests", "fixtures", "snapshots");
 
 const FAKE_ENV = { EXA_API_KEY: "test-key-not-real" } as NodeJS.ProcessEnv;
-const CANDIDATES = ["Midazolam Hydrochloride", "Carboplatin", "Furosemide"];
+const CANDIDATES = ["Midazolam Hydrochloride Injection", "Carboplatin Injection", "Furosemide Injection"];
 
-function stubFetch(payload: unknown, ok = true): typeof fetch {
-  return (async () =>
-    ({
-      ok,
-      json: async () => payload,
-    }) as Response) as typeof fetch;
+const SEARCH_PAYLOAD = {
+  results: [{ highlights: ["Versed is the brand name for midazolam hydrochloride injection."] }],
+};
+
+/** Two-step stub: first call is the plain search, second is Decisions. */
+function stubFetch(decisions: unknown, ok = true): typeof fetch {
+  let call = 0;
+  return (async () => {
+    call++;
+    const payload = call === 1 ? SEARCH_PAYLOAD : decisions;
+    return { ok, json: async () => payload } as Response;
+  }) as typeof fetch;
 }
 
 function decisionsPayload(choice: string, confidence: number) {
@@ -47,14 +53,14 @@ async function main() {
   check("E2 enabled with key", exaEnabled(FAKE_ENV) === true);
 
   // --- proposeGenericMatch ---
-  const noKey = await proposeGenericMatch("Versed", CANDIDATES, stubFetch(decisionsPayload("Midazolam Hydrochloride", 0.95)), {} as NodeJS.ProcessEnv);
+  const noKey = await proposeGenericMatch("Versed", CANDIDATES, stubFetch(decisionsPayload("Midazolam Hydrochloride Injection", 0.95)), {} as NodeJS.ProcessEnv);
   check("E3 no key returns null", noKey === null);
 
-  const above = await proposeGenericMatch("Versed 5mg vial", CANDIDATES, stubFetch(decisionsPayload("Midazolam Hydrochloride", 0.95)), FAKE_ENV);
-  check("E4 above-threshold pick", above?.proposed_generic_name === "Midazolam Hydrochloride" && above?.above_threshold === true, JSON.stringify(above));
+  const above = await proposeGenericMatch("Versed 5mg vial", CANDIDATES, stubFetch(decisionsPayload("Midazolam Hydrochloride Injection", 0.95)), FAKE_ENV);
+  check("E4 above-threshold pick", above?.proposed_generic_name === "Midazolam Hydrochloride Injection" && above?.above_threshold === true, JSON.stringify(above));
 
-  const below = await proposeGenericMatch("Versed 5mg vial", CANDIDATES, stubFetch(decisionsPayload("Midazolam Hydrochloride", 0.42)), FAKE_ENV);
-  check("E5 below-threshold pick flagged", below?.proposed_generic_name === "Midazolam Hydrochloride" && below?.above_threshold === false, JSON.stringify(below));
+  const below = await proposeGenericMatch("Versed 5mg vial", CANDIDATES, stubFetch(decisionsPayload("Midazolam Hydrochloride Injection", 0.42)), FAKE_ENV);
+  check("E5 below-threshold pick flagged", below?.proposed_generic_name === "Midazolam Hydrochloride Injection" && below?.above_threshold === false, JSON.stringify(below));
 
   const none = await proposeGenericMatch("Acetaminophen", CANDIDATES, stubFetch(decisionsPayload(EXA_NONE_OPTION, 0.97)), FAKE_ENV);
   check("E6 none option proposes nothing", none !== null && none.proposed_generic_name === null, JSON.stringify(none));
@@ -121,6 +127,14 @@ async function main() {
   );
   const disabledFindings = (disabled.structured as { findings: Finding[] }).findings;
   check("E17 no key leaves findings untouched", disabledFindings[0].exa_proposal === undefined);
+
+  // --- Shortlist fits Exa's 5,000-char question limit ---
+  const { shortlistCandidates } = await import("../src/exa.js");
+  const many = Array.from({ length: 224 }, (_, i) => `Drug Number ${i} Injection`);
+  many.push("Midazolam Hydrochloride Injection");
+  const short = shortlistCandidates(many, new Set(["midazolam", "versed"]));
+  check("E18 shortlist caps at 20 and ranks overlap first",
+    short.length <= 20 && short[0] === "Midazolam Hydrochloride Injection", JSON.stringify(short.slice(0, 3)));
 
   summary("test-exa");
 }
