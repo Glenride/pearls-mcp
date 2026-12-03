@@ -45,7 +45,7 @@ import {
   RESOURCE_MIME_TYPE,
 } from "@modelcontextprotocol/ext-apps/server";
 import { getDrugShortageRecord, getDrugShortageById, getShortageSnapshot, searchShortages } from "./shortages.js";
-import { assessProductExposure, generateExposureReport, parseProductsCsv } from "./exposure.js";
+import { assessProductExposure, assessProductExposureWithExa, generateExposureReport, parseProductsCsv } from "./exposure.js";
 import { attestationStatement, type EvidenceRecord } from "./evidence.js";
 import { SERVER_INSTRUCTIONS, STATUS_VALUES } from "./pearls.js";
 
@@ -596,7 +596,7 @@ function createServer() {
     {
       title: "Assess product exposure",
       description:
-        "Compare an organization's supplied drug product list against the latest weekly drug shortage snapshot and return evidence-linked exposure findings. Supply either products (array of {name (required), ndc, manufacturer, strength, dosage_form, inventory_quantity, open_purchase_orders}) or csv (a CSV string with a header row; recognized columns: product name, NDC, manufacturer, strength, dosage form, inventory quantity, open purchase orders). Matching follows a five-level hierarchy, strongest first: (1) exact identifier match on NDC; (2) exact product and presentation match on name, strength, and dosage form; (3) manufacturer and product match; (4) ingredient, strength, and dosage-form match; (5) possible match requiring human review. Levels are not equivalent — a drug can be reported in one presentation and not another. Each finding carries the supplied product, match level and matching method, the matched shortage record (generic name, presentation, package NDC, company, status, source dates), source, retrieval date, snapshot id and date, and a review status: potential_match, review_required, identifier_conflict (the supplied NDC matches a record that disagrees with the supplied catalog information), or no_match_identified. A potential match identifies documented overlap between the supplied list and this snapshot's records; it does not establish that the organization will run out of a medication. No match identified means no corresponding record was found in this snapshot; it does not establish product availability or absence of supply risk. FDA and ASHP counts are kept separate and never merged. This tool does not predict shortages and does not recommend purchasing. Research context, not clinical guidance. Use generate_exposure_report to format these findings into a report.",
+        "Compare an organization's supplied drug product list against the latest weekly drug shortage snapshot and return evidence-linked exposure findings. Supply either products (array of {name (required), ndc, manufacturer, strength, dosage_form, inventory_quantity, open_purchase_orders}) or csv (a CSV string with a header row; recognized columns: product name, NDC, manufacturer, strength, dosage form, inventory quantity, open purchase orders). Matching follows a five-level hierarchy, strongest first: (1) exact identifier match on NDC; (2) exact product and presentation match on name, strength, and dosage form; (3) manufacturer and product match; (4) ingredient, strength, and dosage-form match; (5) possible match requiring human review. Levels are not equivalent — a drug can be reported in one presentation and not another. Each finding carries the supplied product, match level and matching method, the matched shortage record (generic name, presentation, package NDC, company, status, source dates), source, retrieval date, snapshot id and date, and a review status: potential_match, review_required, identifier_conflict (the supplied NDC matches a record that disagrees with the supplied catalog information), or no_match_identified. A potential match identifies documented overlap between the supplied list and this snapshot's records; it does not establish that the organization will run out of a medication. No match identified means no corresponding record was found in this snapshot; it does not establish product availability or absence of supply risk. FDA and ASHP counts are kept separate and never merged. This tool does not predict shortages and does not recommend purchasing. Research context, not clinical guidance. When EXA_API_KEY is configured, Level 5 and no-match findings also carry an advisory Exa Decisions name-identity proposal with a confidence score for the human reviewer; a proposal never changes a review status. Use generate_exposure_report to format these findings into a report.",
       inputSchema: z.object({
         products: z
           .array(productInputSchema)
@@ -634,7 +634,7 @@ function createServer() {
           ],
         };
       }
-      const r = assessProductExposure(
+      const r = await assessProductExposureWithExa(
         list as unknown as Parameters<typeof assessProductExposure>[0],
         csvErrors
       );

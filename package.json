@@ -28,7 +28,7 @@
     "build": "tsc && npm run build --prefix web",
     "dev": "tsx watch src/server.ts",
     "start": "node dist/server.js",
-    "test": "tsx tests/test-live.ts && tsx tests/test-comparison.ts && tsx tests/test-data.ts && tsx tests/test-skill.ts && tsx tests/test-ui.ts && tsx tests/test-evidence.ts && tsx tests/test-exposure.ts",
+    "test": "tsx tests/test-live.ts && tsx tests/test-comparison.ts && tsx tests/test-data.ts && tsx tests/test-skill.ts && tsx tests/test-ui.ts && tsx tests/test-evidence.ts && tsx tests/test-exposure.ts && tsx tests/test-exa.ts",
     "compare": "tsx tests/compare-report.ts",
     "build:web": "npm run build --prefix web"
   },

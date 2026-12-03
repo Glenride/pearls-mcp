@@ -47,6 +47,7 @@ import {
 } from "./evidence.js";
 import { DISCLAIMER, STATUS_LABELS, type ShortageStatus } from "./pearls.js";
 import type { ToolResult } from "./shortages.js";
+import { exaEnabled, proposeGenericMatch, type ExaProposal } from "./exa.js";
 
 export const MAX_PRODUCTS = 500;
 export const MAX_MATCHES_PER_FINDING = 10;
@@ -120,6 +121,12 @@ export interface Finding {
   snapshot_id: string;
   snapshot_date: string;
   note: string;
+  /**
+   * Advisory Exa Decisions proposal for Level 5 / no-match findings
+   * (present only when EXA_API_KEY is configured). Never changes
+   * review_status — a human confirms identity against the record.
+   */
+  exa_proposal?: ExaProposal | null;
 }
 
 export interface ExposureCounts {
@@ -789,6 +796,63 @@ export function assessProductExposure(
       limitations,
     },
   };
+}
+
+export const EXA_METHODOLOGY_ADDENDUM =
+  " Exa Decisions proposals (when EXA_API_KEY is configured) are advisory name-identity suggestions attached to Level 5 and no-match findings for the human reviewer. A proposal never changes a review status and never attests a shortage fact; the snapshot record remains the only source of record.";
+
+/**
+ * assess_product_exposure plus advisory Exa Decisions proposals.
+ *
+ * Runs the deterministic five-level assessment first, then — only
+ * when EXA_API_KEY is configured — asks Exa which snapshot generic
+ * name each Level 5 (review_required) or no-match product most
+ * likely refers to. Proposals attach to findings as `exa_proposal`
+ * and are appended to the finding note. Review statuses, counts,
+ * and matched records are never altered by a proposal. Any Exa
+ * failure leaves the finding exactly as the deterministic pass
+ * produced it (fail-open).
+ */
+export async function assessProductExposureWithExa(
+  products: ProductInput[],
+  csvErrors: string[] = [],
+  proposeFn: typeof proposeGenericMatch = proposeGenericMatch,
+  env: NodeJS.ProcessEnv = process.env
+): Promise<ToolResult> {
+  const result = assessProductExposure(products, csvErrors);
+  if (!result.success || !exaEnabled(env)) return result;
+
+  const structured = result.structured as { findings?: Finding[]; methodology?: string };
+  const findings = structured.findings;
+  if (!findings || findings.length === 0) return result;
+
+  const fuzzy = findings.filter(
+    (f) => f.review_status === "review_required" || f.review_status === "no_match_identified"
+  );
+  if (fuzzy.length === 0) return result;
+
+  const snap = ensureSnapshot();
+  if (!snap.ok) return result;
+  const pres = ensurePresentations(snap);
+  if (!pres.ok) return result;
+  const candidates = [...new Set(pres.presentations.map((p) => p.generic_name))];
+
+  let attached = 0;
+  for (const f of fuzzy) {
+    const proposal = await proposeFn(f.product.name, candidates, fetch, env);
+    f.exa_proposal = proposal;
+    if (proposal) {
+      const oldLine = findingLine(f);
+      f.note = `${f.note} ${proposal.note}`;
+      result.text = result.text.replace(oldLine, findingLine(f));
+      attached++;
+    }
+  }
+
+  if (attached > 0 && typeof structured.methodology === "string") {
+    structured.methodology = structured.methodology + EXA_METHODOLOGY_ADDENDUM;
+  }
+  return result;
 }
 
 // --- generate_exposure_report ---
