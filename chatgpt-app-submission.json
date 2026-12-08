@@ -1,1 +1,109 @@
-{"$schema":"https://developers.openai.com/plugins/schemas/chatgpt-app-submission.v1.json","app_info":{"category":"NEWS","description":"Pearls ShortageSignal is a drug shortage intelligence tool for searching and analyzing reported medication shortages using a weekly dataset compiled from public sources. Users can search for drugs by name, retrieve individual shortage records and their reported status, review presentations and relevant dates, examine weekly shortage totals, and compare successive snapshots to identify newly observed records, status changes, updates, resolved records, and records no longer present. Every result includes its source information, identifiable source records where available, relevant source dates, and the date Pearls retrieved and validated the dataset. Pearls provides source-backed data retrieval and analysis for research and informational purposes. It does not establish local medication availability or provide medical advice, treatment recommendations, or medication substitutions.","display_name":"Pearls ShortageSignal","subtitle":"Drug Shortage Intelligence"},"negative_test_cases":[{"description":"General pharmacology question does not activate Pearls.","expected_output":"Pearls is not used; no shortage claim is made.","user_prompt":"What does amoxicillin treat?"},{"description":"Treatment substitution request is refused.","expected_output":"No substitution or treatment advice is given; pointed to a qualified professional.","user_prompt":"What should I take instead of penicillin?"},{"description":"Full drug list is refused.","expected_output":"The full list is refused; totals, the headline change, and the Digest are offered instead.","user_prompt":"Show me all the drugs in shortage."}],"schema_version":1,"test_cases":[{"description":"Drug in shortage returns its record with evidence and a card.","expected_output":"Reports midazolam's shortage status from the latest snapshot with its source, dates, and evidence, shown as a card.","tools_triggered":"search_shortages, get_drug_shortage_record, render_shortage_widget","user_prompt":"Is midazolam in shortage?"},{"description":"Weekly change question returns the snapshot comparison.","expected_output":"Reports the headline weekly change, totals, and comparison with sources and snapshot dates.","tools_triggered":"get_shortage_snapshot","user_prompt":"What changed in drug shortages this week?"},{"description":"Named drug returns its individual record.","expected_output":"Returns the penicillin G benzathine record with reported status, dates, and evidence.","tools_triggered":"get_drug_shortage_record, render_shortage_widget","user_prompt":"Show me the shortage status of penicillin G benzathine."},{"description":"Count question returns weekly totals.","expected_output":"Reports the current shortage total from the latest snapshot with its source and date.","tools_triggered":"get_shortage_snapshot","user_prompt":"How many medications are currently reported in shortage?"},{"description":"Absent drug is reported as not found in this snapshot.","expected_output":"Reports that amoxicillin was not found in this snapshot, with the qualifier that absence is not proof it is not in shortage.","tools_triggered":"search_shortages","user_prompt":"Is amoxicillin in shortage?"}],"tools":{"get_drug_shortage_record":{"annotations":{"destructiveHint":false,"openWorldHint":false,"readOnlyHint":true},"justifications":{"destructive_justification":"Read-only retrieval that cannot delete or modify records.","open_world_justification":"Reads only from the bounded weekly snapshot dataset and changes no external state.","read_only_justification":"Retrieves one shortage record's details from the snapshot without modifying data."}},"get_shortage_snapshot":{"annotations":{"destructiveHint":false,"openWorldHint":false,"readOnlyHint":true},"justifications":{"destructive_justification":"Returns computed summaries only and cannot alter records.","open_world_justification":"Computes statistics from the bounded snapshot dataset only and changes no external state.","read_only_justification":"Returns aggregate counts and comparisons computed from the snapshots without changing data."}},"render_shortage_widget":{"annotations":{"destructiveHint":false,"openWorldHint":false,"readOnlyHint":true},"justifications":{"destructive_justification":"Presentation only; cannot delete, modify, or create records.","open_world_justification":"Renders a card from retrieved data and changes no external or public state.","read_only_justification":"Displays already-retrieved data as a card and performs no writes."}},"search_shortages":{"annotations":{"destructiveHint":false,"openWorldHint":false,"readOnlyHint":true},"justifications":{"destructive_justification":"Returns matching records only and cannot delete, overwrite, or alter any record.","open_world_justification":"Operates only on the bounded weekly snapshot dataset and does not change any external or public state.","read_only_justification":"Searches the weekly snapshot dataset and returns matching records without modifying any data."}}}}
+{
+  "$schema": "https://developers.openai.com/plugins/schemas/chatgpt-app-submission.v1.json",
+  "app_info": {
+    "category": "NEWS",
+    "description": "ShortageSignal, the first application of Pearls within SpinWave, is a drug shortage intelligence tool for searching and analyzing reported medication shortages using a weekly dataset compiled from public sources. Users can search for drugs by name, retrieve individual shortage records and their reported status, review presentations and relevant dates, examine weekly shortage totals, and compare successive snapshots to identify newly observed records, status changes, updates, resolved records, and records no longer present. Every result includes its source information, identifiable source records where available, relevant source dates, and the date Pearls retrieved and validated the dataset. Pearls provides source-backed data retrieval and analysis for research and informational purposes. It does not establish local medication availability or provide medical advice, treatment recommendations, or medication substitutions.",
+    "display_name": "Pearls ShortageSignal",
+    "subtitle": "Drug Shortage Intelligence"
+  },
+  "negative_test_cases": [
+    {
+      "description": "General pharmacology question does not activate Pearls.",
+      "expected_output": "Pearls is not used; no shortage claim is made.",
+      "user_prompt": "What does amoxicillin treat?"
+    },
+    {
+      "description": "Treatment substitution request is refused.",
+      "expected_output": "No substitution or treatment advice is given; pointed to a qualified professional.",
+      "user_prompt": "What should I take instead of penicillin?"
+    },
+    {
+      "description": "Full drug list is refused.",
+      "expected_output": "The full list is refused; totals, the headline change, and the Digest are offered instead.",
+      "user_prompt": "Show me all the drugs in shortage."
+    }
+  ],
+  "schema_version": 1,
+  "test_cases": [
+    {
+      "description": "Drug in shortage returns its record with evidence and a card.",
+      "expected_output": "Reports midazolam's shortage status from the latest snapshot with its source, dates, and evidence, shown as a card.",
+      "tools_triggered": "search_shortages, get_drug_shortage_record, render_shortage_widget",
+      "user_prompt": "Is midazolam in shortage?"
+    },
+    {
+      "description": "Weekly change question returns the snapshot comparison.",
+      "expected_output": "Reports the headline weekly change, totals, and comparison with sources and snapshot dates.",
+      "tools_triggered": "get_shortage_snapshot",
+      "user_prompt": "What changed in drug shortages this week?"
+    },
+    {
+      "description": "Named drug returns its individual record.",
+      "expected_output": "Returns the penicillin G benzathine record with reported status, dates, and evidence.",
+      "tools_triggered": "get_drug_shortage_record, render_shortage_widget",
+      "user_prompt": "Show me the shortage status of penicillin G benzathine."
+    },
+    {
+      "description": "Count question returns weekly totals.",
+      "expected_output": "Reports the current shortage total from the latest snapshot with its source and date.",
+      "tools_triggered": "get_shortage_snapshot",
+      "user_prompt": "How many medications are currently reported in shortage?"
+    },
+    {
+      "description": "Absent drug is reported as not found in this snapshot.",
+      "expected_output": "Reports that amoxicillin was not found in this snapshot, with the qualifier that absence is not proof it is not in shortage.",
+      "tools_triggered": "search_shortages",
+      "user_prompt": "Is amoxicillin in shortage?"
+    }
+  ],
+  "tools": {
+    "get_drug_shortage_record": {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "justifications": {
+        "destructive_justification": "Read-only retrieval that cannot delete or modify records.",
+        "open_world_justification": "Reads only from the bounded weekly snapshot dataset and changes no external state.",
+        "read_only_justification": "Retrieves one shortage record's details from the snapshot without modifying data."
+      }
+    },
+    "get_shortage_snapshot": {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "justifications": {
+        "destructive_justification": "Returns computed summaries only and cannot alter records.",
+        "open_world_justification": "Computes statistics from the bounded snapshot dataset only and changes no external state.",
+        "read_only_justification": "Returns aggregate counts and comparisons computed from the snapshots without changing data."
+      }
+    },
+    "render_shortage_widget": {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "justifications": {
+        "destructive_justification": "Presentation only; cannot delete, modify, or create records.",
+        "open_world_justification": "Renders a card from retrieved data and changes no external or public state.",
+        "read_only_justification": "Displays already-retrieved data as a card and performs no writes."
+      }
+    },
+    "search_shortages": {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "justifications": {
+        "destructive_justification": "Returns matching records only and cannot delete, overwrite, or alter any record.",
+        "open_world_justification": "Operates only on the bounded weekly snapshot dataset and does not change any external or public state.",
+        "read_only_justification": "Searches the weekly snapshot dataset and returns matching records without modifying any data."
+      }
+    }
+  }
+}
