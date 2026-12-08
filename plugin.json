@@ -4,7 +4,7 @@
     "name": "Glenride",
     "url": "https://pearls.glenride.com"
   },
-  "description": "Pearls searches and analyzes reported drug shortages, tracks weekly changes, and provides source-verified status information.",
+  "description": "Pearls, a framework within SpinWave, searches and analyzes reported drug shortages, tracks weekly changes, and provides source-verified status information.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -20,12 +20,13 @@
         "developerName": "Glenride",
         "displayName": "Pearls ShortageSignal",
         "logo": "./assets/logo/pearls-logo-1024.png",
-        "longDescription": "Pearls ShortageSignal is a drug shortage intelligence tool for searching and analyzing reported medication shortages using a weekly dataset compiled from public sources. Users can search for drugs by name, retrieve individual shortage records and their reported status, review presentations and relevant dates, examine weekly shortage totals, and compare successive snapshots to identify newly observed records, status changes, updates, resolved records, and records no longer present. Every result includes its source information, identifiable source records where available, relevant source dates, and the date Pearls retrieved and validated the dataset. Pearls provides source-backed data retrieval and analysis for research and informational purposes. It does not establish local medication availability or provide medical advice, treatment recommendations, or medication substitutions.",
+        "longDescription": "ShortageSignal, the first application of Pearls within SpinWave, is a drug shortage intelligence tool for searching and analyzing reported medication shortages using a weekly dataset compiled from public sources. Users can search for drugs by name, retrieve individual shortage records and their reported status, review presentations and relevant dates, examine weekly shortage totals, and compare successive snapshots to identify newly observed records, status changes, updates, resolved records, and records no longer present. Every result includes its source information, identifiable source records where available, relevant source dates, and the date Pearls retrieved and validated the dataset. Pearls provides source-backed data retrieval and analysis for research and informational purposes. It does not establish local medication availability or provide medical advice, treatment recommendations, or medication substitutions.",
         "privacyPolicyURL": "https://pearls.glenride.com/privacy",
         "shortDescription": "Drug Shortage Intelligence",
         "supportURL": "https://pearls.glenride.com",
         "termsOfServiceURL": "https://pearls.glenride.com/terms",
-        "websiteURL": "https://pearls.glenride.com"
+        "websiteURL": "https://pearls.glenride.com",
+        "category": "Data & Analytics"
       },
       "publication": {
         "release_notes": "Version 1.2.2: drug shortage intelligence positioning made explicit and consistent across the listing, server instructions, skill, and tool descriptions; the record tool renamed to get_drug_shortage_record; tools are now strictly read-only (no writes of any kind); every tool result carries a Pearls Evidence Record (source, source record, source dates, verified time, what was checked and what was not verified); the attestation positioning — Pearls attests to what it retrieved, recorded, and validated, never to absolute real-world truth; the weekly comparison surfaces reason-level changes (54 records updated in the 2026-11-23 snapshot versus 2026-11-17, including changes with no date or status movement); the drug shortage record card re-resolves its record server-side so the card always shows the real values."

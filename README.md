@@ -21,10 +21,11 @@ to local availability. See `ATTESTATION.md` for the standard.
 
 ## Brand
 
-Pearls is the brand. ShortageSignal is one of four product lines under
-Pearls — alongside Shortages&Shifts (LinkedIn), Digest (the Monday
-digest / lead magnet), and Drug Shortage Intelligence (the full analysis,
-paid $25/mo). ShortageSignal is a sibling of the others, not their parent.
+Pearls is the framework within SpinWave. ShortageSignal is Pearls' first
+application — the ChatGPT/Claude plugin for drug shortage intelligence.
+The Pearls work also reaches people through Shortages&Shifts (LinkedIn),
+the Digest (the Monday digest / lead magnet), and Drug Shortage
+Intelligence (the full analysis, paid $25/mo).
 The plugin is "Pearls | ShortageSignal"; the MCP server name is `pearls`.
 
 ## What it does

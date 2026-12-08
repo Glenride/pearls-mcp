@@ -16,8 +16,9 @@ status changes, updates, resolved records, and records no longer
 present. It is read-only, returning summary results and individual
 records, not the complete dataset. Pearls provides informational
 data retrieval and analysis, not medical advice.
-ShortageSignal is one of four Pearls product lines (ShortageSignal,
-Shortages&Shifts, Digest, Drug Shortage Intelligence — the full analysis).
+ShortageSignal is Pearls' first application (the plugin). Pearls also
+reaches people through Shortages&Shifts, Digest, and Drug Shortage
+Intelligence (the full analysis).
 
 **Evidence-First: the AI is the interface; the evidence is the
 product.** Every answer carries a Pearls Evidence Record — the claim,
