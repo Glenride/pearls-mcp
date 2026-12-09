@@ -22,6 +22,7 @@
   "engines": {
     "node": ">=18"
   },
+  "license": "SEE LICENSE IN LICENSE",
   "name": "pearls-plugin",
   "private": true,
   "scripts": {
